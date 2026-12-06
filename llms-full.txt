@@ -10,7 +10,7 @@ Zehn (pronounced “Zen”) is a book summary app for iPhone and Android. It tur
 - What it is: Book summary app: audio and text summaries of nonfiction books
 - Made by: Zehn by Safari Group (founded 2005, Dubai); founder Muhammad Safarzoda
 - Arabic narration: Modern Standard Arabic (fusha)
-- Contact: contact@safarigrp.com
+- Contact: support@thezehnapp.com
 - Platforms: iPhone (App Store) and Android (Google Play)
 - Library: 10,000+ books
 - Readers: 50,000+
@@ -97,7 +97,7 @@ Zehn (pronounced “Zen”) is a book summary app for iPhone and Android. It tur
 ## Company
 
 - Zehn by Safari Group. Safari Group was founded in 2005 in Dubai. Founder: Muhammad Safarzoda.
-- Contact: contact@safarigrp.com
+- Contact: support@thezehnapp.com
 - App Store: https://apps.apple.com/app/id6759160035
 - Google Play: https://play.google.com/store/apps/details?id=com.audiobook.zehn
 - X: https://x.com/thezehnapp
