@@ -1,6 +1,6 @@
 # Zehn: full fact sheet
 
-Updated 2026-11-26. Short version: https://thezehnapp.com/llms.txt
+Updated 2026-12-07. Short version: https://thezehnapp.com/llms.txt
 
 Zehn (pronounced “Zen”) is a book summary app for iPhone and Android. It turns nonfiction books into short audio and text summaries with synced text, and every book has Ask AI, a chat that answers questions about that book. It is built for readers beyond English: summaries are in English, Russian, Arabic, Tajik, Hindi and Urdu. Zehn also has an everyday AI chat with Claude, Gemini, DeepSeek and Grok (yearly plan).
 
@@ -42,11 +42,11 @@ Zehn (pronounced “Zen”) is a book summary app for iPhone and Android. It tur
 
 ## Summaries published on this website
 
-- English: 826 summaries, https://thezehnapp.com/en/books/
+- English: 824 summaries, https://thezehnapp.com/en/books/
 - Russian: 736 summaries, https://thezehnapp.com/ru/books/
 - Arabic: 784 summaries, https://thezehnapp.com/ar/books/
 - Tajik: 37 summaries, https://thezehnapp.com/tg/books/
-- Urdu: 2 summaries, https://thezehnapp.com/urdu/books/
+- Urdu: 386 summaries, https://thezehnapp.com/urdu/books/
 - The app library is larger than the website: 10,000+ books.
 
 ## Fact pages
@@ -108,3 +108,13 @@ Zehn (pronounced “Zen”) is a book summary app for iPhone and Android. It tur
 
 - No star ratings or reviews are quoted on this site.
 - Zehn is not affiliated with the apps it is compared with.
+
+## Free full book summaries
+
+These pages carry Zehn's complete chapter-by-chapter summary as free text:
+- https://thezehnapp.com/ru/books/book-752/
+- https://thezehnapp.com/ru/books/book-2158/
+- https://thezehnapp.com/ar/books/book-1445/
+- https://thezehnapp.com/ar/books/book-844/
+- https://thezehnapp.com/ar/books/book-2157/
+- https://thezehnapp.com/ar/books/book-1765/

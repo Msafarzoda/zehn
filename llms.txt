@@ -14,11 +14,12 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 ## Book summary catalogs
 
 - [All books](https://thezehnapp.com/books/): every summary, filter by language and category
-- [English book summaries](https://thezehnapp.com/en/books/): 826 summaries by category
+- [English book summaries](https://thezehnapp.com/en/books/): 824 summaries by category
 - [Russian book summaries](https://thezehnapp.com/ru/books/): 736 summaries by category
 - [Arabic book summaries](https://thezehnapp.com/ar/books/): 784 summaries by category
 - [Tajik book summaries](https://thezehnapp.com/tg/books/): 37 summaries by category
-- [Urdu book summaries](https://thezehnapp.com/urdu/books/): 2 summaries by category
+- [Urdu book summaries](https://thezehnapp.com/urdu/books/): 386 summaries by category
+- [Hindi book summaries](https://thezehnapp.com/hindi/books/): 396 summaries by category
 
 ## Pages
 
@@ -322,7 +323,6 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [How to Stop Losing Your Shit with Your Kids](https://thezehnapp.com/en/books/how-to-stop-losing-your-shit-with-your-kids/): 7 min summary, by Carla Naumburg
 - [How to Stop Procrastinating](https://thezehnapp.com/en/books/how-to-stop-procrastinating/): 13 min summary, by Steve Scott
 - [How to Talk So Kids Will Listen & Listen So Kids Will Talk](https://thezehnapp.com/en/books/how-to-talk-so-kids-will-listen-listen-so-kids-will-talk/): 17 min summary, by Adele Faber
-- [How to Talk So Kids Will Listen & Listen So Kids Will Talk](https://thezehnapp.com/en/books/how-to-talk-so-kids-will-listen-listen-so-kids-will-talk-514/): 18 min summary, by Adele Faber and Elaine Mazlish
 - [How to Talk So Teens Will Listen & Listen So Teens Will Talk](https://thezehnapp.com/en/books/how-to-talk-so-teens-will-listen-listen-so-teens-will-talk/): 10 min summary, by Adele Faber
 - [How to Talk To Anyone](https://thezehnapp.com/en/books/how-to-talk-to-anyone/): 18 min summary, by Leil Lowndes
 - [How to Win Friends and Influence People](https://thezehnapp.com/en/books/how-to-win-friends-and-influence-people/): 20 min summary, by Dale Carnegie
@@ -437,7 +437,6 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [Never Split the Difference](https://thezehnapp.com/en/books/never-split-the-difference/): 12 min summary, by Chris Voss
 - [Nexus](https://thezehnapp.com/en/books/nexus/): 17 min summary, by Yuval Noah Harari
 - [Nice Girls Don't Get the Corner Office](https://thezehnapp.com/en/books/nice-girls-don-t-get-the-corner-office/): 16 min summary, by Lois P. Frankl
-- [Nice Girls Don't Get the Corner Office](https://thezehnapp.com/en/books/nice-girls-don-t-get-the-corner-office-2660/): 15 min summary, by Lois P. Frankel, Phd
 - [Nickel and Dimed](https://thezehnapp.com/en/books/nickel-and-dimed/): 23 min summary, by Barbara Ehrenreich
 - [Nine Lies About Work](https://thezehnapp.com/en/books/nine-lies-about-work/): 17 min summary, by Marcus Buckingham, Ashley Goodball
 - [No Bad Kids](https://thezehnapp.com/en/books/no-bad-kids/): 17 min summary, by Janet Lansbury
@@ -2436,5 +2435,798 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 
 ## Urdu book summaries
 
+- [100 ملین ڈالر کی آفرز](https://thezehnapp.com/urdu/books/book-3472/): 29 min summary, by Alex Hormozi
+- [30 دن: اپنی عادتیں بدلیں، اپنی زندگی بدلیں](https://thezehnapp.com/urdu/books/book-3501/): 29 min summary, by Marc Reklau
+- [80/20 سیلز اور مارکیٹنگ](https://thezehnapp.com/urdu/books/book-3473/): 29 min summary, by Perry Marshal
+- [9 جاپانی عادتیں جو آپ کی زندگی بدل دیں گی](https://thezehnapp.com/urdu/books/book-3081/): 29 min summary, by Andrea Rodriguez
+- [90 سیکنڈز میں لوگوں کا دل کیسے جیتیں](https://thezehnapp.com/urdu/books/book-3520/): 28 min summary, by Nicholas Boothman
+- [ADHD کمال ہے](https://thezehnapp.com/urdu/books/book-3109/): 29 min summary, by Pen Holderness, Kim Holderness
+- [ADHD کی حامل خواتین کے لیے ایک انقلابی رہنما](https://thezehnapp.com/urdu/books/book-3100/): 28 min summary, by Sari Solden
+- [آؤ بات کریں](https://thezehnapp.com/urdu/books/book-3734/): 28 min summary, by Therese Huston, PhD
+- [آؤٹ لیو: طویل العمری کا سائنس اور فن](https://thezehnapp.com/urdu/books/book-3576/): 29 min summary, by Peter Attia, MD
+- [آئن سٹائن](https://thezehnapp.com/urdu/books/book-3548/): 29 min summary, by Jeff Bezos, Walter Isaacson
+- [آئن سٹائن کے ساتھ چاند پر چہل قدمی](https://thezehnapp.com/urdu/books/book-3698/): 29 min summary, by Joshua Foer, BA
+- [آج ہی کریں](https://thezehnapp.com/urdu/books/book-3684/): 29 min summary, by Darius Foroux
+- [آسان](https://thezehnapp.com/urdu/books/book-3687/): 31 min summary, by Stellan Moreira
+- [آفس کے بدمزاج لوگ](https://thezehnapp.com/urdu/books/book-3638/): 27 min summary, by Tessa West
+- [آل دی پریزیڈنٹس مین](https://thezehnapp.com/urdu/books/book-3540/): 28 min summary, by Carl Bernstain
+- [آل سیکیور](https://thezehnapp.com/urdu/books/book-3113/): 28 min summary, by Tom Satterly, Steve Jackson
+- [آپ کے کیریئر کی کسی کو پرواہ نہیں](https://thezehnapp.com/urdu/books/book-3750/): 28 min summary, by Erika Ayers Badan
+- [آیوروید: خود شفایابی کا علم](https://thezehnapp.com/urdu/books/book-3126/): 29 min summary, by Dr. Vasant Lad
+- [اس کتاب کو مت جلائیں](https://thezehnapp.com/urdu/books/book-3613/): 28 min summary, by dave rubin
+- [اسینشل ازم](https://thezehnapp.com/urdu/books/book-3688/): 29 min summary, by Liz Wiseman, MBA, Greg McKeown, MBA
+- [اعداد کے لیے ذہن](https://thezehnapp.com/urdu/books/book-3098/): 30 min summary, by Barbara Oakley
+- [اعلیٰ ظرفی کی قیادت](https://thezehnapp.com/urdu/books/book-3717/): 28 min summary, by John C. Maxwell
+- [امریکن آئیکن: ایلن ملالی اور فورڈ کو بچانے کی جنگ](https://thezehnapp.com/urdu/books/book-3114/): 29 min summary, by Bruce G. Hoffman
+- [امپرفیکشنسٹ کیسے بنیں](https://thezehnapp.com/urdu/books/book-3517/): 28 min summary, by Stephen Guise
+- [امکانات کا انتخاب](https://thezehnapp.com/urdu/books/book-3141/): 29 min summary, by Sukhinder Singh Cassidy
+- [امید کوئی حکمت عملی نہیں](https://thezehnapp.com/urdu/books/book-3483/): 28 min summary, by Rick Page
+- [انتظامی الجھنوں سے شاندار قیادت تک](https://thezehnapp.com/urdu/books/book-3746/): 28 min summary, by Scott Jeffrey Miller
+- [انتہائی موثر لوگ کیسے بات کرتے ہیں](https://thezehnapp.com/urdu/books/book-3637/): 28 min summary, by Peter D. Andrei
+- [اندر سے اچھا](https://thezehnapp.com/urdu/books/book-3164/): 28 min summary, by Dr. Becky Kennedy
+- [انسپائرڈ](https://thezehnapp.com/urdu/books/book-3636/): 30 min summary, by Marty Cagan
+- [انفلوئنسر فاسٹ ٹریک](https://thezehnapp.com/urdu/books/book-3490/): 27 min summary, by Gundi Gabrielle
+- [انٹرپرینیور کی گفت و شنید](https://thezehnapp.com/urdu/books/book-3703/): 29 min summary, by Samuel Dinnar, Lawrence Susskind
+- [اور اس سے آپ کو کیسا محسوس ہوتا ہے؟](https://thezehnapp.com/urdu/books/book-3583/): 29 min summary, by Joshua Fletcher
+- [اِف: کپلنگ کے امریکی سالوں کی انکہی کہانی](https://thezehnapp.com/urdu/books/book-3559/): 28 min summary, by Christopher Benfey
+- [اٹھارہ منٹ](https://thezehnapp.com/urdu/books/book-3091/): 30 min summary, by Peter Bregman
+- [اپالو کا تیر](https://thezehnapp.com/urdu/books/book-3119/): 29 min summary, by Nicholas A. Christakis, PhD
+- [اپنا جنون تلاش کریں](https://thezehnapp.com/urdu/books/book-3510/): 27 min summary, by Henri Junttila
+- [اپنا وقت واپس خریدیں](https://thezehnapp.com/urdu/books/book-3754/): 28 min summary, by Dan Martell
+- [اپنی بہترین حالت میں](https://thezehnapp.com/urdu/books/book-3122/): 28 min summary, by Carey Nieuwhof
+- [اپنی دولت کی مشین بنائیں](https://thezehnapp.com/urdu/books/book-3670/): 28 min summary, by Mel H. Abraham
+- [اپنی زندگی کو ڈیزائن کریں](https://thezehnapp.com/urdu/books/book-3505/): 29 min summary, by Bill Burnett, Dave Evans
+- [اپنے انوکھے پن کو اپنائیں](https://thezehnapp.com/urdu/books/book-3508/): 29 min summary, by Felicia Day
+- [اپنے بندر ذہن کو مت کھلائیں](https://thezehnapp.com/urdu/books/book-3590/): 28 min summary, by Jennifer Shannon
+- [اپنے بے چین دماغ کی نئی ترتیب](https://thezehnapp.com/urdu/books/book-3578/): 28 min summary, by Catherine M. Pittman, Phd, Elizabeth M. Karle, MLIS
+- [اپنے دماغ کو ارتقا دیں](https://thezehnapp.com/urdu/books/book-3596/): 27 min summary, by Joe Dispenza
+- [اپنے دماغ کو بدلیں، اپنی زندگی کو بدلیں](https://thezehnapp.com/urdu/books/book-3587/): 28 min summary, by Daniel G. Amen, MD
+- [اپنے ذہن کو الجھنوں سے پاک کریں](https://thezehnapp.com/urdu/books/book-3651/): 28 min summary, by S.J. Scott, Barrie Davenport
+- [اپنے ذہن کی قید سے باہر نکلیں](https://thezehnapp.com/urdu/books/book-3654/): 27 min summary, by Jennie Allen
+- [اپنے ذہنی انتشار کی صفائی](https://thezehnapp.com/urdu/books/book-3588/): 27 min summary, by Caroline Leaf
+- [اپنے لیے للیز خود خریدیں](https://thezehnapp.com/urdu/books/book-3503/): 28 min summary, by Tara Schuster
+- [اپنے ناقدین کو گلے لگائیں](https://thezehnapp.com/urdu/books/book-3486/): 28 min summary, by Jay Baer
+- [اپنے پیسوں کو ایک سمجھدار انسان کی طرح سنبھالیں](https://thezehnapp.com/urdu/books/book-3679/): 29 min summary, by Sam Backbessinger
+- [اپنے ہر دن کو کیسے منظم کریں](https://thezehnapp.com/urdu/books/book-3696/): 27 min summary, by 99U, Jocelyn K. Glei
+- [اچھی حکمتِ عملی، بُری حکمتِ عملی](https://thezehnapp.com/urdu/books/book-3165/): 30 min summary, by Richard Rumelt
+- [اچھی عادتیں، بری عادتیں](https://thezehnapp.com/urdu/books/book-3603/): 26 min summary, by Wendy Wood
+- [اچھے سے عظیم تک](https://thezehnapp.com/urdu/books/book-3713/): 27 min summary, by Jim Collins
+- [اکیسویں صدی میں سرمایہ](https://thezehnapp.com/urdu/books/book-3139/): 29 min summary, by Thomas Piketti
+- [اگر آپ اتنے سمجھدار ہیں تو خوش کیوں نہیں؟](https://thezehnapp.com/urdu/books/book-3663/): 27 min summary, by Raj Raghunathan
+- [اگر آپ پہلے نہیں ہیں، تو آپ آخری ہیں](https://thezehnapp.com/urdu/books/book-3488/): 29 min summary, by Grant Cardone
+- [اگر تم نے بتایا](https://thezehnapp.com/urdu/books/book-3560/): 26 min summary, by Gregg Olsen
+- [اہم گفتگو](https://thezehnapp.com/urdu/books/book-3176/): 29 min summary, by Patterson, Grenny
+- [ایجاد اور جستجو](https://thezehnapp.com/urdu/books/book-3562/): 29 min summary, by Jeff Bezos, Walter Isaacson
+- [ایسے بات کریں کہ بچے سنیں اور ایسے سنیں کہ بچے بات کریں](https://thezehnapp.com/urdu/books/book-3499/): 29 min summary, by Adele Faber
+- [ایلن کار کا سگریٹ چھوڑنے کا آسان طریقہ](https://thezehnapp.com/urdu/books/book-3569/): 29 min summary, by Allen Carr
+- [ایلون مسک](https://thezehnapp.com/urdu/books/book-3549/): 28 min summary, by Ashlee Vance
+- [ایلیٹ سیلز سٹریٹجیز](https://thezehnapp.com/urdu/books/book-3178/): 28 min summary, by Anthony Iannarino
+- [ایمپیتھ](https://thezehnapp.com/urdu/books/book-3595/): 29 min summary, by Judy Dyer
+- [اینڈ دی بینڈ پلیڈ آن](https://thezehnapp.com/urdu/books/book-3610/): 30 min summary, by Randy Shilts
+- [اینڈی وارہول ایک ذخیرہ اندوز تھا](https://thezehnapp.com/urdu/books/book-3115/): 30 min summary, by Claudia Kalb
+- [ایچ مارٹ میں روتے ہوئے](https://thezehnapp.com/urdu/books/book-3547/): 26 min summary, by Michelle Zauner
+- [ایڈیٹس](https://thezehnapp.com/urdu/books/book-3558/): 29 min summary, by Laura Clery
+- [ایک الجھے ہوئے ذہن کے لیے مائنڈ فلنس گائیڈ](https://thezehnapp.com/urdu/books/book-3099/): 29 min summary, by Ruby Wax
+- [ایک اچھا دن کیسے گزاریں](https://thezehnapp.com/urdu/books/book-3695/): 27 min summary, by Caroline Webb
+- [ایک بے وقعت عورت](https://thezehnapp.com/urdu/books/book-3104/): 29 min summary, by Sonia Purnell
+- [ایک خوبصورت، بھیانک دن گزاریں!](https://thezehnapp.com/urdu/books/book-3660/): 29 min summary, by Kate Bowler, PhD
+- [ایک دوسرا دماغ بنانا](https://thezehnapp.com/urdu/books/book-3742/): 30 min summary, by Tiago Forte
+- [ایک کی کمپنی](https://thezehnapp.com/urdu/books/book-3146/): 30 min summary, by Paul Jarvis
+- [ایک ہزار دماغ](https://thezehnapp.com/urdu/books/book-3102/): 30 min summary, by Jeff Hawkins
+- [ایکسٹریم اونرشپ](https://thezehnapp.com/urdu/books/book-3709/): 28 min summary, by Jocko Willink, Leif Babin
+- [ایکیگائی](https://thezehnapp.com/urdu/books/book-3664/): 29 min summary, by Hector Garcia, Francesc Miralles
+- [اے آئی کا جھوٹا نسخہ](https://thezehnapp.com/urdu/books/book-3112/): 28 min summary, by Arvind Narayanan, Sayash Kapoor
+- [اے ڈی ایچ ڈی 2.0: بکھری توجہ کے ساتھ کامیابی کی نئی سائنس](https://thezehnapp.com/urdu/books/book-3107/): 30 min summary, by Edward M. Hallowel, John J. Ratey
+- [اے ڈی ایچ ڈی برائے ذہین خواتین](https://thezehnapp.com/urdu/books/book-3108/): 29 min summary, by Tracy Otsuka
+- [با مقصد سننے کا ہنر](https://thezehnapp.com/urdu/books/book-3522/): 28 min summary, by Patrick King
+- [بات چیت کا فن](https://thezehnapp.com/urdu/books/book-3502/): 29 min summary, by Alan Garner
+- [باخبر: موجودگی کا علم اور مشق](https://thezehnapp.com/urdu/books/book-3125/): 31 min summary, by Daniel J. Siegel
+- [باس کیسے بنیں](https://thezehnapp.com/urdu/books/book-3514/): 27 min summary, by Lilly Singh
+- [باشعور علیحدگی](https://thezehnapp.com/urdu/books/book-3080/): 29 min summary, by Katherine Woodward Thomas
+- [باشعور قیادت](https://thezehnapp.com/urdu/books/book-3148/): 28 min summary, by John Mackey, Steve McIntosh, Carter Phipps
+- [بالکل کیا کہنا ہے](https://thezehnapp.com/urdu/books/book-3704/): 27 min summary, by Phil M. Jones
+- [بامعنی کام کیسے تلاش کریں](https://thezehnapp.com/urdu/books/book-3169/): 30 min summary, by Roman Krznaric
+- [باہر سے قیادت](https://thezehnapp.com/urdu/books/book-3722/): 30 min summary, by Stacey Abrams
+- [بحران سے نجات](https://thezehnapp.com/urdu/books/book-3749/): 29 min summary, by W. Edwards Deming
+- [بدھا کا دماغ](https://thezehnapp.com/urdu/books/book-3650/): 29 min summary, by Richard Mendius, MD, Rick Hanson, PhD.
+- [برانڈز کیسے ترقی کرتے ہیں](https://thezehnapp.com/urdu/books/book-3484/): 30 min summary, by Prof. Byron Sharp
+- [برن آؤٹ](https://thezehnapp.com/urdu/books/book-3586/): 29 min summary, by Emily Nagoski, PhD, Amelia Nagoski, DMA
+- [برن: میٹابولزم کی نئی سائنس](https://thezehnapp.com/urdu/books/book-3573/): 27 min summary, by Herman Pontzer
+- [برنگنگ اپ بےبے](https://thezehnapp.com/urdu/books/book-3494/): 28 min summary, by Pamela Druckerman
+- [بروٹوپیا: سلیکون ویلی کے مردانہ کلب کا خاتمہ](https://thezehnapp.com/urdu/books/book-3086/): 28 min summary, by Emily Chang
+- [بروک ملینیئل](https://thezehnapp.com/urdu/books/book-3082/): 30 min summary, by Erin Lowry
+- [بریف: کم الفاظ، گہرا اثر](https://thezehnapp.com/urdu/books/book-3630/): 28 min summary, by Joseph McCormack
+- [بزنس ماڈل جنریشن](https://thezehnapp.com/urdu/books/book-3622/): 30 min summary, by Alexander Osterwalder
+- [بس خریدتے رہیں](https://thezehnapp.com/urdu/books/book-3676/): 29 min summary, by NIck Maggiulli
+- [بلائنڈ اسپاٹ](https://thezehnapp.com/urdu/books/book-3585/): 28 min summary, by Mahzarin R. Banaji, Anthony G. Greenwald
+- [بلڈ ٹریپ سے فرار](https://thezehnapp.com/urdu/books/book-3633/): 30 min summary, by Melissa Perri
+- [بلڈنگ اے اسٹوری برانڈ](https://thezehnapp.com/urdu/books/book-3475/): 30 min summary, by Donald Miller
+- [بلڈی گڈ دولت کے 13 قدم](https://thezehnapp.com/urdu/books/book-3095/): 28 min summary, by Ashwin Sanghi, Sunil Dalal
+- [بلین ڈالر لوزر](https://thezehnapp.com/urdu/books/book-3544/): 29 min summary, by Reeves Wiedeman
+- [بننا](https://thezehnapp.com/urdu/books/book-3129/): 28 min summary, by Michelle Obama
+- [بوسٹ!](https://thezehnapp.com/urdu/books/book-3136/): 28 min summary, by Michael Bar-Eli
+- [بُرا محسوس کرنا کیسے چھوڑیں](https://thezehnapp.com/urdu/books/book-3515/): 28 min summary, by Andrea Owen
+- [بٹ کوائن ارب پتی](https://thezehnapp.com/urdu/books/book-3135/): 30 min summary, by Ben Mezrich
+- [بچوں پر غصہ کرنا کیسے چھوڑیں](https://thezehnapp.com/urdu/books/book-3500/): 28 min summary, by Carla Naumburg
+- [بچے کیسے کامیاب ہوتے ہیں](https://thezehnapp.com/urdu/books/book-3496/): 28 min summary, by Paul Tough
+- [بڑا، چھریرا، اور طاقتور](https://thezehnapp.com/urdu/books/book-3571/): 28 min summary, by Michael Matthews, PhD
+- [بڑی چھلانگ](https://thezehnapp.com/urdu/books/book-3134/): 29 min summary, by Gay Hendricks
+- [بکواس نوکریاں](https://thezehnapp.com/urdu/books/book-3138/): 30 min summary, by David Graeber
+- [بگ فرینڈشپ](https://thezehnapp.com/urdu/books/book-3175/): 29 min summary, by Aminatou Sow, Ann Friedman
+- [بہتر اسٹریچنگ](https://thezehnapp.com/urdu/books/book-3089/): 29 min summary, by Joe Yoon
+- [بہتر انداز میں فخر کریں](https://thezehnapp.com/urdu/books/book-3631/): 27 min summary, by Meredith Fineman
+- [بہتر محسوس کریں](https://thezehnapp.com/urdu/books/book-3599/): 29 min summary, by David D. Burns, MD
+- [بہتر کاروباری تحریر کی رہنمائی](https://thezehnapp.com/urdu/books/book-3167/): 29 min summary, by Bryan A. Garner
+- [بہترین زندگی کے لیے مشورے](https://thezehnapp.com/urdu/books/book-3509/): 28 min summary, by Kevin Kelly
+- [بہترین نوکری جو آپ کبھی کریں گے](https://thezehnapp.com/urdu/books/book-3131/): 30 min summary, by Dr. C.K. Bray
+- [بہترین کی تلاش](https://thezehnapp.com/urdu/books/book-3171/): 30 min summary, by Thomas J. Peters, Robert H. Waterman
+- [بیچنے کے فن میں مہارت کیسے حاصل کریں](https://thezehnapp.com/urdu/books/book-3487/): 30 min summary, by Tom Hopkins
+- [بیڈ تھراپی](https://thezehnapp.com/urdu/books/book-3611/): 28 min summary, by Abigail Shrier
+- [بے باک گفتگو](https://thezehnapp.com/urdu/books/book-3711/): 30 min summary, by Susan Scott
+- [بے چینی سے آگے](https://thezehnapp.com/urdu/books/book-3090/): 28 min summary, by Martha Beck
+- [بے چینی سے جڑے](https://thezehnapp.com/urdu/books/book-3584/): 29 min summary, by Jessica Baum
+- [تخلیقی اعتماد](https://thezehnapp.com/urdu/books/book-3153/): 29 min summary, by Tom Kelley, David Kelley
+- [تخلیقی شیروں کی قیادت](https://thezehnapp.com/urdu/books/book-3716/): 30 min summary, by Todd Henry
+- [ترغیب کی نفسیات](https://thezehnapp.com/urdu/books/book-3489/): 28 min summary, by Robert B. Cialdini
+- [تعلقات میں بے چینی](https://thezehnapp.com/urdu/books/book-3582/): 29 min summary, by Theresa Miller
+- [تلاشِ آزادی](https://thezehnapp.com/urdu/books/book-3552/): 28 min summary, by Omid Scobie, Carolyn Durand
+- [توجہ](https://thezehnapp.com/urdu/books/book-3512/): 28 min summary, by Daniel Goleman, PhD
+- [توجہ کا دورانیہ](https://thezehnapp.com/urdu/books/book-3123/): 29 min summary, by Gloria Mark
+- [ثابت قدمی کی پرورش](https://thezehnapp.com/urdu/books/book-3511/): 28 min summary, by Thomas R. Hoerr, PhD
+- [جاب تھراپی](https://thezehnapp.com/urdu/books/book-3640/): 29 min summary, by Tessa West
+- [جادوئی الفاظ](https://thezehnapp.com/urdu/books/book-3529/): 30 min summary, by David Tim
+- [جانور، سبزی، معجزہ](https://thezehnapp.com/urdu/books/book-3116/): 27 min summary, by Barbara Kingsolver, Camille Kingsolver, Steven L. Hopp, PhD
+- [جانے دیں](https://thezehnapp.com/urdu/books/book-3667/): 29 min summary, by David R. Hawkins, MD, PhD
+- [جذبات کی ایسی کی تیسی](https://thezehnapp.com/urdu/books/book-3600/): 28 min summary, by Michael Bennett, MD, Sarah Bennett
+- [جذبات کی حقیقت](https://thezehnapp.com/urdu/books/book-3594/): 29 min summary, by Paul Ekman
+- [جذباتی ذہانت](https://thezehnapp.com/urdu/books/book-3592/): 28 min summary, by Daniel Goleman, PhD
+- [جذباتی طور پر ناپختہ والدین کے بالغ بچے](https://thezehnapp.com/urdu/books/book-3110/): 27 min summary, by Lindsay C
+- [جسٹ ورک](https://thezehnapp.com/urdu/books/book-3719/): 28 min summary, by Kim Scott
+- [جمعہ تک ایک نیا بچہ](https://thezehnapp.com/urdu/books/book-3498/): 28 min summary, by Kevin Leman
+- [جو بھی تم چاہو](https://thezehnapp.com/urdu/books/book-3118/): 29 min summary, by Derek Sivers
+- [جو سب سے اہم ہے وہ کریں](https://thezehnapp.com/urdu/books/book-3683/): 30 min summary, by Rob Shallenberger and Steve Shallenberger
+- [جوائے فل](https://thezehnapp.com/urdu/books/book-3665/): 28 min summary, by Ingrid Fetell Lee
+- [جونی آئیو](https://thezehnapp.com/urdu/books/book-3564/): 29 min summary, by Leander Kahney
+- [جھوٹ کی پہچان کا رہنما](https://thezehnapp.com/urdu/books/book-3097/): 29 min summary, by Daniel J. Levitin
+- [جیب، جیب، جیب، رائٹ ہک](https://thezehnapp.com/urdu/books/book-3492/): 29 min summary, by Gary Vaynerchuk
+- [جیسے میں ہوں](https://thezehnapp.com/urdu/books/book-3566/): 28 min summary, by Cicely Tyson, Michelle Burford
+- [جے زی](https://thezehnapp.com/urdu/books/book-3565/): 29 min summary, by Michael Eric Dyson
+- [حقیقی دنیا میں فنِ تحریر](https://thezehnapp.com/urdu/books/book-3151/): 30 min summary, by Matthew Salesses
+- [حقیقی دنیا کے لیے ڈیزائن](https://thezehnapp.com/urdu/books/book-3158/): 29 min summary, by Victor Papanek
+- [حقیقی منافع](https://thezehnapp.com/urdu/books/book-3545/): 28 min summary, by Chip gaines
+- [حکمتِ عملی کے ساتھ سوچنے کا ایچ بی آر گائیڈ](https://thezehnapp.com/urdu/books/book-3168/): 28 min summary, by Harvard Business Review
+- [خبطی بنیں یا اوسط درجے پر رہیں](https://thezehnapp.com/urdu/books/book-3729/): 30 min summary, by Grant Cardone
+- [خلا نورد کی زمینی زندگی کی گائیڈ](https://thezehnapp.com/urdu/books/book-3541/): 28 min summary, by chris handfield
+- [خود تک واپسی کا راستہ](https://thezehnapp.com/urdu/books/book-3173/): 30 min summary, by Ian Morgan Cron, Suzanne Stabile
+- [خود میں انقلاب لائیں](https://thezehnapp.com/urdu/books/book-3624/): 27 min summary, by Jay Samit
+- [خوراک، ادویات اور ڈوپامائن](https://thezehnapp.com/urdu/books/book-3574/): 29 min summary, by David A. Kessler
+- [خوشگوار ریٹائرمنٹ کے راز](https://thezehnapp.com/urdu/books/book-3672/): 29 min summary, by Ernie J. Zelinski
+- [خوشگوار وقت](https://thezehnapp.com/urdu/books/book-3658/): 26 min summary, by Cassie Holmes, PhD
+- [خوشی کی بیداری](https://thezehnapp.com/urdu/books/book-3124/): 29 min summary, by James Baraz, Shoshana Alexander
+- [خوشی ہی خوشی، مزہ کچھ نہیں](https://thezehnapp.com/urdu/books/book-3179/): 29 min summary, by Jennifer Senior
+- [خوشی ہی راستہ ہے](https://thezehnapp.com/urdu/books/book-3659/): 29 min summary, by Wayne W. Dyer, PhD
+- [خون، پسینہ، اور پکسلز](https://thezehnapp.com/urdu/books/book-3543/): 28 min summary, by Jason Schreier
+- [دس فیصد زیادہ خوش](https://thezehnapp.com/urdu/books/book-3093/): 28 min summary, by Dan Harris
+- [دشمن کے ساتھ تعاون](https://thezehnapp.com/urdu/books/book-3145/): 30 min summary, by Adam Kahane
+- [دلچسپ گفتگو: بات ساتھ کریں، سنائیں نہیں](https://thezehnapp.com/urdu/books/book-3705/): 28 min summary, by Susan Scott
+- [دماغ کی خوراک](https://thezehnapp.com/urdu/books/book-3572/): 27 min summary, by Lisa Mosconi
+- [دماغ کے اصول](https://thezehnapp.com/urdu/books/book-3085/): 30 min summary, by John Medina
+- [دماغ کے سائے](https://thezehnapp.com/urdu/books/book-3700/): 28 min summary, by V. S. Ramachandran and Sandra Blakeslee
+- [دنیا کو بدل دینے والی تقاریر](https://thezehnapp.com/urdu/books/book-3748/): 28 min summary, by Simon Sebag Montefiore, PhD
+- [دو سلطنتوں کے درمیان](https://thezehnapp.com/urdu/books/book-3132/): 29 min summary, by Suleika Jaouad
+- [دوست بنانے اور لوگوں کو متاثر کرنے کے گر](https://thezehnapp.com/urdu/books/book-3525/): 27 min summary, by Dale Carnegie
+- [دوست، محبت کرنے والے، اور وہ بڑی خوفناک چیز](https://thezehnapp.com/urdu/books/book-3551/): 27 min summary, by Matthew Perry
+- [دولت مند کنسلٹنٹ](https://thezehnapp.com/urdu/books/book-2975/): 28 min summary, by Taylor Welch
+- [دوڑنے کے لیے پیدا ہوئے](https://thezehnapp.com/urdu/books/book-3542/): 29 min summary, by Christopher McDougall
+- [دی انوویٹرز ڈی این اے](https://thezehnapp.com/urdu/books/book-3625/): 28 min summary, by Jeff H. Dyer, Hal B. Gregersen, Clayton M. Christensen
+- [دی بگ ون](https://thezehnapp.com/urdu/books/book-3744/): 28 min summary, by Michael T. Osterholm, Mark Olshaker
+- [دیرپا بنیاد](https://thezehnapp.com/urdu/books/book-3137/): 28 min summary, by Jim Collison
 - [دینا اور لینا](https://thezehnapp.com/urdu/books/book-2650/): 17 min summary, by Adam grant
+- [ذہنی وسعت پیدا کریں](https://thezehnapp.com/urdu/books/book-3152/): 29 min summary, by Derek Draper
+- [رابن ہڈ میتھ](https://thezehnapp.com/urdu/books/book-3701/): 30 min summary, by Noah Giansuracusa
+- [رضامندی کا راستہ](https://thezehnapp.com/urdu/books/book-3707/): 29 min summary, by Roger Fisher, WIlliam Ury, Bruce Patton
+- [ری ورک](https://thezehnapp.com/urdu/books/book-3649/): 28 min summary, by Jason Fried, David Heinemeier Hansson
+- [زندگی کے 12 اصول](https://thezehnapp.com/urdu/books/book-3094/): 28 min summary, by Jordan B. Peterson
+- [زیادہ مت سوچیں](https://thezehnapp.com/urdu/books/book-3656/): 27 min summary, by Anne Bogel
+- [زیرو تک پہنچنا](https://thezehnapp.com/urdu/books/book-3539/): 28 min summary, by Jayson Gaddis
+- [سب سے اہم کام سب سے پہلے](https://thezehnapp.com/urdu/books/book-3689/): 30 min summary, by Stephen R. Covey, A. Roger Merrill, Rebecca R. Merrill
+- [سب سے مشکل کام پہلے کریں](https://thezehnapp.com/urdu/books/book-3685/): 27 min summary, by Brian Tracy
+- [سب مارکیٹرز جھوٹے ہیں](https://thezehnapp.com/urdu/books/book-3474/): 30 min summary, by Seth Godin
+- [سب کچھ برباد ہے](https://thezehnapp.com/urdu/books/book-3507/): 30 min summary, by Mark Manson
+- [سب کی پہلی پسند کیسے بنیں](https://thezehnapp.com/urdu/books/book-3478/): 29 min summary, by Theresa M. Lina
+- [سبق: ایک بامقصد زندگی کا راستہ](https://thezehnapp.com/urdu/books/book-3567/): 28 min summary, by Gisele Bundchen
+- [سرخ قحط: سٹالن کی یوکرین کے خلاف جنگ](https://thezehnapp.com/urdu/books/book-3087/): 29 min summary, by Anne Applebaum
+- [سرمایہ دارانہ منشور](https://thezehnapp.com/urdu/books/book-3140/): 29 min summary, by Robert T. Kiyosaki
+- [سلیپ سمارٹر](https://thezehnapp.com/urdu/books/book-3579/): 29 min summary, by Shawn Stevenson
+- [سٹوئک کے خطوط](https://thezehnapp.com/urdu/books/book-3527/): 29 min summary, by Lucius Annaeus SennecaClassics HQ
+- [سپارک: ورزش اور دماغ](https://thezehnapp.com/urdu/books/book-3580/): 29 min summary, by John J. Ratey & Eric Hagerman
+- [سپر فورکاسٹنگ](https://thezehnapp.com/urdu/books/book-3702/): 29 min summary, by Philip E. Tetlock, PhD, Ten Gardner
+- [سکون](https://thezehnapp.com/urdu/books/book-3753/): 28 min summary, by Fearne Cotton
+- [شائستگی سے لوگوں کو دفع ہونے کا طریقہ](https://thezehnapp.com/urdu/books/book-3521/): 29 min summary, by Alba Cardalda
+- [شاندار احساس](https://thezehnapp.com/urdu/books/book-3598/): 28 min summary, by David D. Burns, MD
+- [صرف بچے](https://thezehnapp.com/urdu/books/book-3568/): 28 min summary, by Patti Smith
+- [صفر کے ساتھ مریں](https://thezehnapp.com/urdu/books/book-3671/): 28 min summary, by Bill Perkins
+- [صفِ اول کا لیڈر](https://thezehnapp.com/urdu/books/book-3712/): 29 min summary, by Ant Middleton
+- [طاقت سے طاقت تک](https://thezehnapp.com/urdu/books/book-3653/): 28 min summary, by Arthur C. Brooks
+- [طاقت کے 48 اصول](https://thezehnapp.com/urdu/books/book-2970/): 30 min summary, by Robert Greene
 - [طاقت کے ۴۸ قوانین](https://thezehnapp.com/urdu/books/book-2654/): 18 min summary, by Robert Greene
+- [طاقتور سوالات](https://thezehnapp.com/urdu/books/book-3645/): 28 min summary, by Andrew Sobel, Jerold Panas
+- [عادات کو جوڑنے کا فن](https://thezehnapp.com/urdu/books/book-3757/): 30 min summary, by S.J. Scott
+- [عام کروڑ پتی](https://thezehnapp.com/urdu/books/book-3737/): 27 min summary, by Chris Hogan
+- [عظیم جرات](https://thezehnapp.com/urdu/books/book-3504/): 30 min summary, by Brene Brown, PhD
+- [عورت منصوبہ بناتی ہے](https://thezehnapp.com/urdu/books/book-3103/): 28 min summary, by Maye Musk
+- [غیر معقول جوش](https://thezehnapp.com/urdu/books/book-3673/): 27 min summary, by Robert J. Shiller
+- [غیر معمولی](https://thezehnapp.com/urdu/books/book-3160/): 29 min summary, by Daniel M. Cable
+- [فانی ہونا](https://thezehnapp.com/urdu/books/book-3130/): 28 min summary, by Atul Gawande, MD
+- [فعال سماعت کی تکنیک](https://thezehnapp.com/urdu/books/book-3106/): 29 min summary, by Nixaly Leonardo, LCSW
+- [فلو: بہترین تجربے کی نفسیات](https://thezehnapp.com/urdu/books/book-3652/): 27 min summary, by Mihaly Csikszentmihalyi
+- [فلیش بوائز](https://thezehnapp.com/urdu/books/book-3738/): 27 min summary, by Michael Lewis
+- [فنش](https://thezehnapp.com/urdu/books/book-3686/): 29 min summary, by Jon Acuff
+- [فِش!](https://thezehnapp.com/urdu/books/book-3710/): 28 min summary, by Stephen C. Lundin, PhD, Harry Paul, John Christensen
+- [فیئر پلے](https://thezehnapp.com/urdu/books/book-3538/): 28 min summary, by Eve Rodsky
+- [قیادت کی جرات](https://thezehnapp.com/urdu/books/book-3156/): 28 min summary, by Brene Brown, PhD
+- [قیادت کے اسباق](https://thezehnapp.com/urdu/books/book-3745/): 28 min summary, by Stephanie Schriock, Christina Reynolds
+- [قیادت: حکمت عملی اور تدابیر](https://thezehnapp.com/urdu/books/book-3725/): 28 min summary, by Jocko Willing
+- [لائیو وائرڈ: ہمیشہ بدلتا دماغ](https://thezehnapp.com/urdu/books/book-3172/): 28 min summary, by David Eagleman
+- [لامتناہی کسٹمرز](https://thezehnapp.com/urdu/books/book-3477/): 28 min summary, by Marcus Sheridan
+- [لامحدود ذہن](https://thezehnapp.com/urdu/books/book-3526/): 28 min summary, by Jo Boaler
+- [لامحدود کی جستجو](https://thezehnapp.com/urdu/books/book-3554/): 29 min summary, by Michael Lewis
+- [لنچ پن](https://thezehnapp.com/urdu/books/book-3735/): 30 min summary, by Seth Godin
+- [لوزر تھنک](https://thezehnapp.com/urdu/books/book-3528/): 29 min summary, by Scott Adams
+- [لوسٹ اینڈ فاؤنڈر](https://thezehnapp.com/urdu/books/book-3629/): 29 min summary, by Rand Fishkin
+- [لوگ جو کھیل کھیلتے ہیں](https://thezehnapp.com/urdu/books/book-3601/): 30 min summary, by Eric Berne
+- [لوگوں کو تیزی سے کیسے پڑھیں](https://thezehnapp.com/urdu/books/book-3606/): 29 min summary, by Patrick King
+- [لوگوں کے لیے مقناطیس کیسے بنیں](https://thezehnapp.com/urdu/books/book-3516/): 28 min summary, by Leil Lowndes
+- [لوگوں کے لیے مقناطیس کیسے بنیں](https://thezehnapp.com/urdu/books/book-3518/): 28 min summary, by Marc Reklau
+- [لکڑیاں کاٹنا اور پانی بھرنا](https://thezehnapp.com/urdu/books/book-3142/): 28 min summary, by Joshua Medcalf
+- [لیڈرشِفٹ](https://thezehnapp.com/urdu/books/book-3720/): 29 min summary, by John C. Maxwell
+- [لیڈرشپ](https://thezehnapp.com/urdu/books/book-3721/): 28 min summary, by Doris Kearns Goodwin, PhD
+- [لیڈرشپ اور خود فریبی](https://thezehnapp.com/urdu/books/book-3724/): 29 min summary, by The Arbinger Institute
+- [مائنڈ میجک](https://thezehnapp.com/urdu/books/book-3531/): 29 min summary, by James R. Doty
+- [مائیکرو سکلز](https://thezehnapp.com/urdu/books/book-3641/): 29 min summary, by Adaira Landry, MD, Resa E. Lewiss, MD
+- [ماسٹرز آف سکیل](https://thezehnapp.com/urdu/books/book-3628/): 27 min summary, by Reid Hoffman, June Cohen, Deron Triff
+- [مالیاتی خرافات کا خاتمہ](https://thezehnapp.com/urdu/books/book-3677/): 31 min summary, by Garrett B. Gunderson, Stephen Palmer
+- [مبتدیوں کے لیے مائنڈ فلنیس](https://thezehnapp.com/urdu/books/book-3668/): 29 min summary, by Jon Kabat-Zinn
+- [متعدی: چیزیں کیوں مقبول ہو جاتی ہیں](https://thezehnapp.com/urdu/books/book-3149/): 29 min summary, by Jonah Berger
+- [مثبت توانائی، خوشگوار زندگی](https://thezehnapp.com/urdu/books/book-3657/): 29 min summary, by Vex King
+- [مجھے تم سے نفرت ہے، مجھے چھوڑ کر مت جاؤ](https://thezehnapp.com/urdu/books/book-3607/): 29 min summary, by Dr. Jerold J. Kreisman, MD, Hal Straus
+- [مختلف بنیں: ایسی مارکیٹنگ جسے نظرانداز کرنا ناممکن ہے](https://thezehnapp.com/urdu/books/book-3163/): 28 min summary, by Mike Michalowicz
+- [مذاکرات کے ہیکس](https://thezehnapp.com/urdu/books/book-3706/): 29 min summary, by Simon Rycraft
+- [مزاح، سنجیدگی سے](https://thezehnapp.com/urdu/books/book-3170/): 30 min summary, by Dr. Jennifer Aaker
+- [مسابقتی حکمتِ عملی](https://thezehnapp.com/urdu/books/book-3147/): 32 min summary, by Michael E. Porter, PhD
+- [مساوات](https://thezehnapp.com/urdu/books/book-3708/): 30 min summary, by Minal Bopaiah
+- [مستقبل کی فزکس](https://thezehnapp.com/urdu/books/book-3743/): 29 min summary, by Michio Kaku
+- [مشترکہ ذہانت: مصنوعی ذہانت کے ساتھ زندگی اور کام](https://thezehnapp.com/urdu/books/book-3143/): 29 min summary, by Ethan Mollick
+- [مشکل وقت کے لیے اچھی معاشیات](https://thezehnapp.com/urdu/books/book-3615/): 29 min summary, by Abhijit V. Banerjee, PhD, Esther Duflo, PhD
+- [مشکل کام کریں](https://thezehnapp.com/urdu/books/book-3506/): 29 min summary, by Steve Magness
+- [مشکل گفتگوئیں](https://thezehnapp.com/urdu/books/book-3159/): 30 min summary, by Douglas Sone, Bruce Patton, Sheila Heen, Roger Fisher
+- [مصنوعی ذہانت کے دور میں مسابقت](https://thezehnapp.com/urdu/books/book-3731/): 28 min summary, by Marco Iansiti
+- [مضبوط ذہن](https://thezehnapp.com/urdu/books/book-3581/): 29 min summary, by Noel Brick
+- [معاشیات ایک سبق میں](https://thezehnapp.com/urdu/books/book-3616/): 29 min summary, by Henry Hazlitt
+- [معاشیات بے نقاب](https://thezehnapp.com/urdu/books/book-3619/): 27 min summary, by Charles Wheelan
+- [مقدس تلاش: کس سے نہیں، بلکہ کیوں؟](https://thezehnapp.com/urdu/books/book-3174/): 28 min summary, by Gary Thomas
+- [ملٹی پلائرز](https://thezehnapp.com/urdu/books/book-3747/): 29 min summary, by Liz Wiseman, MBA, Greg McKeown, MBA
+- [ملین ڈالر ویک اینڈ](https://thezehnapp.com/urdu/books/book-3730/): 29 min summary, by Leah Kagan
+- [ملینیئر سکسیس ہیبٹس](https://thezehnapp.com/urdu/books/book-3530/): 27 min summary, by Dean Graziosi
+- [منی بال](https://thezehnapp.com/urdu/books/book-3642/): 29 min summary, by Michael Lewis
+- [منی ہنی](https://thezehnapp.com/urdu/books/book-3681/): 28 min summary, by Rachel Richards
+- [موثر ابلاغ کی ۴ اہم کنجیاں](https://thezehnapp.com/urdu/books/book-3533/): 28 min summary, by Bento C. Leal III
+- [موثر پریزنٹیشنز کے لیے ایچ بی آر گائیڈ](https://thezehnapp.com/urdu/books/book-3634/): 29 min summary, by Nancy Duarte
+- [میرے والد کے خواب](https://thezehnapp.com/urdu/books/book-3550/): 29 min summary, by Barack Obama
+- [میک ٹائم](https://thezehnapp.com/urdu/books/book-3694/): 29 min summary, by Jake Knapp, John Zeratsky
+- [میں آپ کا جذباتی سہارا دینے والا جانور ہوں](https://thezehnapp.com/urdu/books/book-3617/): 28 min summary, by adam corolla
+- [میں آپ کو امیر بننا سکھاؤں گا](https://thezehnapp.com/urdu/books/book-3675/): 31 min summary, by Ramit Sethi
+- [میں آپ کو دیکھتا ہوں: ریڈیکل ایمپیتھی سے ٹیم کو متحرک کرنا](https://thezehnapp.com/urdu/books/book-3718/): 28 min summary, by Erin Diehl
+- [میں بہت زیادہ تھک چکی ہوں](https://thezehnapp.com/urdu/books/book-3575/): 28 min summary, by Amy Shah
+- [میں مرنا چاہتی ہوں لیکن مجھے ٹوکبوکی کھانی ہے](https://thezehnapp.com/urdu/books/book-3608/): 28 min summary, by Baek Sehee
+- [میں ملالہ ہوں](https://thezehnapp.com/urdu/books/book-3557/): 28 min summary, by Malala Yousafzai, Christina Lamb
+- [میں نے اسے کیسے بنایا](https://thezehnapp.com/urdu/books/book-3626/): 28 min summary, by Guy Raz, Nils Parker
+- [میں نے ایک بڑی سوشل فالونگ کیسے بنائی](https://thezehnapp.com/urdu/books/book-3485/): 29 min summary, by Brendan Kane
+- [نارمل سے تیز](https://thezehnapp.com/urdu/books/book-3597/): 29 min summary, by Peter Shankman
+- [ناقابل انحراف](https://thezehnapp.com/urdu/books/book-3693/): 29 min summary, by Nir Eyal
+- [ناقابلِ مزاحمت: لت لگانے والی ٹیکنالوجی کا عروج](https://thezehnapp.com/urdu/books/book-3609/): 29 min summary, by Adam Alter
+- [ناممکن سے ممکن](https://thezehnapp.com/urdu/books/book-3561/): 29 min summary, by R C Bhargava
+- [نامکمل چیزوں سے محبت](https://thezehnapp.com/urdu/books/book-3666/): 28 min summary, by Haemin Sunim
+- [نامکمل ہمت](https://thezehnapp.com/urdu/books/book-3523/): 28 min summary, by Jessica Honegger
+- [نوکری چھوڑنے کا فن](https://thezehnapp.com/urdu/books/book-3647/): 27 min summary, by Jon Acuff
+- [نکل اینڈ ڈائمڈ](https://thezehnapp.com/urdu/books/book-3620/): 26 min summary, by Barbara Ehrenreich
+- [نیک لڑکیاں کارنر آفس نہیں جاتیں](https://thezehnapp.com/urdu/books/book-3532/): 29 min summary, by Lois P. Frankl
+- [وال اسٹریٹ پر ایک بے ترتیب چہل قدمی](https://thezehnapp.com/urdu/books/book-3101/): 29 min summary, by Burton G. Malkiel
+- [وال اسٹریٹ پر ایک قدم آگے](https://thezehnapp.com/urdu/books/book-3682/): 27 min summary, by Peter Lynch
+- [وقت کے 15 راز جو کامیاب لوگ جانتے ہیں](https://thezehnapp.com/urdu/books/book-3096/): 28 min summary, by Kevin Kruse
+- [وہ قیادت جو کتابوں میں نہیں](https://thezehnapp.com/urdu/books/book-3723/): 29 min summary, by David Green, Bill High
+- [ویگس نرو کی شفا بخش طاقت تک رسائی](https://thezehnapp.com/urdu/books/book-3084/): 28 min summary, by Stanley Rosenberg
+- [ٹائیگر مدر کی جنگی نغمہ](https://thezehnapp.com/urdu/books/book-3127/): 27 min summary, by Amy Chua
+- [ٹال مٹول کی عادت کیسے ختم کریں](https://thezehnapp.com/urdu/books/book-3691/): 27 min summary, by Steve Scott
+- [پائنیئرز: مہاجر تاجروں سے طویل مدتی کامیابی کے اصول](https://thezehnapp.com/urdu/books/book-3646/): 29 min summary, by Nerri Kara Sillaman
+- [پرفارمنس کے لیے کوچنگ](https://thezehnapp.com/urdu/books/book-3144/): 29 min summary, by John Whitmore
+- [پروسیس!](https://thezehnapp.com/urdu/books/book-3751/): 28 min summary, by Gino Wickman, Mike Paton
+- [پلیٹ فارم ریوولیوشن](https://thezehnapp.com/urdu/books/book-3632/): 29 min summary, by Geoffrey G. Parker, PhD, Marshal W. Van Alstyne, PhD, Sangeet Paul Choudari
+- [پوشیدہ صلاحیت](https://thezehnapp.com/urdu/books/book-3513/): 30 min summary, by Adam grant
+- [پوچھنے میں کوئی حرج نہیں](https://thezehnapp.com/urdu/books/book-3083/): 27 min summary, by Trey Gowdy
+- [پوچھو](https://thezehnapp.com/urdu/books/book-3121/): 29 min summary, by Ryan Levesque
+- [پُر امن گفتگو](https://thezehnapp.com/urdu/books/book-3534/): 29 min summary, by Marshall B,. Rosenberg, PhD
+- [پُرسکون رہیں](https://thezehnapp.com/urdu/books/book-3128/): 29 min summary, by Dr. Jill Weber, PhD
+- [پہلے، تمام اصول توڑ دیں](https://thezehnapp.com/urdu/books/book-3714/): 33 min summary, by Marcus Buckingham, Curt Coffman
+- [پیار کے بارے میں جو کچھ میں جانتی ہوں](https://thezehnapp.com/urdu/books/book-3537/): 28 min summary, by Dolly Alderton
+- [پیسوں کے معاملات میں مہارت](https://thezehnapp.com/urdu/books/book-3739/): 27 min summary, by Tiffany Aliche
+- [پیسے کمانا آسان ہے](https://thezehnapp.com/urdu/books/book-3678/): 28 min summary, by Lewis howes
+- [پیٹرن بریکرز](https://thezehnapp.com/urdu/books/book-3733/): 28 min summary, by Mike Maples, Jr. Peter Ziebelman
+- [پیچیدہ سیلز جیتنے والی گفتگو](https://thezehnapp.com/urdu/books/book-3476/): 28 min summary, by Erik Peterson, Tim Riesterer
+- [چست فروخت کاری](https://thezehnapp.com/urdu/books/book-3111/): 29 min summary, by Jill Conrath
+- [چھ ہندسوں کی آمدنی والی خواتین کے راز](https://thezehnapp.com/urdu/books/book-3648/): 29 min summary, by Barbara Stanny
+- [چھوٹی عادات](https://thezehnapp.com/urdu/books/book-3697/): 28 min summary, by Stephen Guise
+- [ڈرٹی لانڈری](https://thezehnapp.com/urdu/books/book-3535/): 29 min summary, by Richard Pink & Roxanne Emery
+- [ڈونٹ اکنامکس](https://thezehnapp.com/urdu/books/book-3614/): 29 min summary, by Kate Raworth
+- [ڈوپامائن ڈیٹوکس](https://thezehnapp.com/urdu/books/book-3591/): 27 min summary, by Thibaut Meurisse
+- [ڈوپامائن: بڑھاپے کے خلاف خفیہ ہتھیار](https://thezehnapp.com/urdu/books/book-3699/): 28 min summary, by Eduardo Perez Mulet
+- [ڈوپامین نیشن](https://thezehnapp.com/urdu/books/book-3593/): 28 min summary, by Anna Lembke, MD
+- [ڈیانا: ان کی اپنی زبانی سچی کہانی](https://thezehnapp.com/urdu/books/book-3546/): 28 min summary, by Andrew Morton
+- [ڈیجیٹل منیمالزم](https://thezehnapp.com/urdu/books/book-3756/): 29 min summary, by Cal Newport
+- [ڈیکارٹ کی غلطی](https://thezehnapp.com/urdu/books/book-3157/): 30 min summary, by Antonio Damasio
+- [ڈے ٹریڈنگ سے روزگار کیسے کمائیں](https://thezehnapp.com/urdu/books/book-3674/): 29 min summary, by Andrew Aziz, PhD
+- [کاروبار کے کھیل میں کیسے جیتیں](https://thezehnapp.com/urdu/books/book-3627/): 29 min summary, by Mark Cuban
+- [کافی سے آگے](https://thezehnapp.com/urdu/books/book-3133/): 28 min summary, by James Beshara, Dan Engle, MD, Katherine Haynes
+- [کال سائن کیاس: قیادت سیکھنے کا سفر](https://thezehnapp.com/urdu/books/book-3088/): 28 min summary, by Jim Mattis, Bing West
+- [کام مکمل کرنے کا فن](https://thezehnapp.com/urdu/books/book-3758/): 29 min summary, by David Allen
+- [کام میں گم: سرمایہ داری سے نجات](https://thezehnapp.com/urdu/books/book-3643/): 29 min summary, by Amelia Horgan
+- [کام پر پاگل پن ضروری نہیں](https://thezehnapp.com/urdu/books/book-3639/): 29 min summary, by Jason Fried, David Heinemeier Hansson
+- [کام کرو](https://thezehnapp.com/urdu/books/book-3755/): 30 min summary, by Steven Pressfield
+- [کام کی جگہ پر بے چینی](https://thezehnapp.com/urdu/books/book-3117/): 28 min summary, by Adrian Gostick, Chester Elton
+- [کامیابی کی طرح عمل کریں، کامیابی کی طرح سوچیں](https://thezehnapp.com/urdu/books/book-3105/): 28 min summary, by Steve Harvey
+- [کامیابی کے لیے سانس لیں](https://thezehnapp.com/urdu/books/book-3752/): 29 min summary, by Sandy Abrams
+- [کبھی اصلی نوکری نہ کریں](https://thezehnapp.com/urdu/books/book-3732/): 29 min summary, by Scott Gerber, Sean Pratt
+- [کبھی اکیلے مت کھائیں](https://thezehnapp.com/urdu/books/book-3644/): 28 min summary, by Keith Ferrazzi, Tahl Raz
+- [کتاب کیسے پڑھیں](https://thezehnapp.com/urdu/books/book-3692/): 29 min summary, by Mortimer J. Adler, Charles Van Doren
+- [کرب شیٹ](https://thezehnapp.com/urdu/books/book-3092/): 29 min summary, by Emily Oster
+- [کرسچن والدین کے لیے 1-2-3 میجک](https://thezehnapp.com/urdu/books/book-3491/): 29 min summary, by Thomas W
+- [کرش اٹ!](https://thezehnapp.com/urdu/books/book-3621/): 29 min summary, by Gary Vaynerchuk
+- [کرشنگ اٹ!](https://thezehnapp.com/urdu/books/book-3623/): 28 min summary, by Gary Vaynerchuk
+- [کریٹیوٹی انک](https://thezehnapp.com/urdu/books/book-3154/): 30 min summary, by Ed Catmull, Amy Wallace
+- [کریکنگ دی پی ایم انٹرویو](https://thezehnapp.com/urdu/books/book-3635/): 28 min summary, by Gayle Laakmann McDowel, Jackie Bavaro
+- [کسی انسان کو کیسے جانیں](https://thezehnapp.com/urdu/books/book-3605/): 28 min summary, by David Brooks
+- [کسی سے بھی کیسے بات کریں](https://thezehnapp.com/urdu/books/book-3524/): 28 min summary, by Leil Lowndes
+- [کلیور گرل فنانس](https://thezehnapp.com/urdu/books/book-3736/): 28 min summary, by Bola Sokunbi
+- [کم خرچ میں پلانٹ بیسڈ غذا](https://thezehnapp.com/urdu/books/book-3577/): 27 min summary, by Toni Okamoto
+- [کوڈیپینڈنٹ نو مور](https://thezehnapp.com/urdu/books/book-3589/): 29 min summary, by Melody Beattie
+- [کچھ خاص نہیں کے بارے میں](https://thezehnapp.com/urdu/books/book-3120/): 28 min summary, by Woody Allen
+- [کھائی کو پار کرنا](https://thezehnapp.com/urdu/books/book-3155/): 30 min summary, by Geoffrey A. Moore
+- [کیا یہ صرف میں ہوں؟](https://thezehnapp.com/urdu/books/book-3563/): 28 min summary, by Miranda Hart
+- [کینٹ ایون: ملینیئلز برن آؤٹ کا شکار کیسے بنے](https://thezehnapp.com/urdu/books/book-3612/): 27 min summary, by Anne Helen Petersen
+- [کیچڑ کے بغیر کنول نہیں](https://thezehnapp.com/urdu/books/book-3669/): 27 min summary, by Thich Hhat Hanh
+- [گانباتے!](https://thezehnapp.com/urdu/books/book-3655/): 29 min summary, by Albert Liebermann
+- [گرفت میں لو](https://thezehnapp.com/urdu/books/book-3162/): 29 min summary, by Gino Wickman, Mike Paton
+- [گرل باس](https://thezehnapp.com/urdu/books/book-3553/): 28 min summary, by Sophia Amoruso
+- [گروئنگ اپ بائیڈن](https://thezehnapp.com/urdu/books/book-3555/): 27 min summary, by Valerie Biden Owens
+- [گروتھ ہیکر مارکیٹنگ](https://thezehnapp.com/urdu/books/book-3480/): 28 min summary, by Ryan Holiday
+- [گفتگو کا کاسانووا](https://thezehnapp.com/urdu/books/book-3150/): 29 min summary, by Dave Perotta
+- [گو پرو](https://thezehnapp.com/urdu/books/book-3479/): 28 min summary, by Eric Worre
+- [گہرا کام](https://thezehnapp.com/urdu/books/book-3177/): 29 min summary, by Cal Newport
+- [گیس لائٹنگ](https://thezehnapp.com/urdu/books/book-3602/): 27 min summary, by Stephanie Moulton Sarkis, PhD
+- [گیپ سیلنگ](https://thezehnapp.com/urdu/books/book-3161/): 29 min summary, by Jim Keenan
+- [ہاؤ ٹو ونٹر](https://thezehnapp.com/urdu/books/book-3662/): 28 min summary, by Kari Leibowitz, PhD
+- [ہائی آؤٹ پٹ مینجمنٹ](https://thezehnapp.com/urdu/books/book-3715/): 30 min summary, by Andrew S. Grove
+- [ہارڈکور سیلف ہیلپ: اینگزائٹی کو بھاڑ میں جانے دیں](https://thezehnapp.com/urdu/books/book-3604/): 28 min summary, by Robert Duff, PhD
+- [ہر مرد کی جنگ](https://thezehnapp.com/urdu/books/book-3536/): 29 min summary, by Stephen Arterburn and Fred Stoeker with Mike Yorkey
+- [ہر کسی کے ساتھ کیسے نبھائیں](https://thezehnapp.com/urdu/books/book-3519/): 28 min summary, by Catherine Stothart
+- [ہسل ہارڈر ہسل سمارٹر](https://thezehnapp.com/urdu/books/book-3556/): 27 min summary, by Curtis “50 Cent” Jackson
+- [ہم کیسے سیکھتے ہیں](https://thezehnapp.com/urdu/books/book-3690/): 29 min summary, by Benedict Carey
+- [ہمسائے میں رہنے والی کروڑ پتی خواتین](https://thezehnapp.com/urdu/books/book-3680/): 29 min summary, by Thomas J. Stanley, PhD
+- [ہمیشہ بھوکے؟](https://thezehnapp.com/urdu/books/book-3570/): 27 min summary, by David Ludwig, MD, PhD
+- [ہٹ میکرز](https://thezehnapp.com/urdu/books/book-3481/): 28 min summary, by Derek Thompson
+- [ہکڈ](https://thezehnapp.com/urdu/books/book-3482/): 30 min summary, by Nir Eyal
+- [ہیملٹن: ایک انقلاب](https://thezehnapp.com/urdu/books/book-3166/): 29 min summary, by Lin-Manuel Miranda, Jeremy McCarter
+- [ہینڈز فری ماما](https://thezehnapp.com/urdu/books/book-3497/): 26 min summary, by Rachel Macy Stafford
+- [ہیویلی میڈیٹیٹڈ](https://thezehnapp.com/urdu/books/book-3661/): 28 min summary, by Dave Asprey
+- [یار، تم باپ بننے والے ہو!](https://thezehnapp.com/urdu/books/book-3495/): 28 min summary, by John Pfeiffer
+- [یوکرینی افسانوی ادب کس طرح بہادری سکھاتا ہے](https://thezehnapp.com/urdu/books/book-3618/): 29 min summary, by Maria Blindiuk
+- [۳۶۵ سکرین فری دن](https://thezehnapp.com/urdu/books/book-3493/): 27 min summary, by Dee Lee
+
+## Hindi book summaries
+
+- [10% ज़्यादा खुश](https://thezehnapp.com/hindi/books/book-3025/): 36 min summary, by Dan Harris
+- [100M ऑफर्स: ऐसे ऑफर्स बनाएं जिन्हें ठुकराना मूर्खता लगे](https://thezehnapp.com/hindi/books/book-3180/): 36 min summary, by Alex Hormozi
+- [18 मिनट: सही चीज़ों को पूरा करने की कला](https://thezehnapp.com/hindi/books/book-3047/): 36 min summary, by Peter Bregman
+- [30 दिन: अपनी आदतें बदलें, अपनी जिंदगी बदलें](https://thezehnapp.com/hindi/books/book-3209/): 36 min summary, by Marc Reklau
+- [365 स्क्रीन फ्री डेज़](https://thezehnapp.com/hindi/books/book-3200/): 35 min summary, by Dee Lee
+- [80/20 सेल्स और मार्केटिंग](https://thezehnapp.com/hindi/books/book-3182/): 36 min summary, by Perry Marshal
+- [9 जापानी आदतें जो आपकी ज़िंदगी बदल देंगी](https://thezehnapp.com/hindi/books/book-3079/): 35 min summary, by Andrea Rodriguez
+- [ADHD शानदार है](https://thezehnapp.com/hindi/books/book-3057/): 34 min summary, by Pen Holderness, Kim Holderness
+- [अंदर से अच्छे](https://thezehnapp.com/hindi/books/book-3006/): 35 min summary, by Dr. Becky Kennedy
+- [अगर तुमने बताया](https://thezehnapp.com/hindi/books/book-3268/): 33 min summary, by Gregg Olsen
+- [अच्छी रणनीति, बुरी रणनीति](https://thezehnapp.com/hindi/books/book-2996/): 34 min summary, by Richard Rumelt
+- [अटेंशन स्पैन: डिजिटल दुनिया में ध्यान की खोज](https://thezehnapp.com/hindi/books/book-3050/): 34 min summary, by Gloria Mark
+- [अत्यधिक प्रभावी लोग कैसे बोलते हैं](https://thezehnapp.com/hindi/books/book-3349/): 36 min summary, by Peter D. Andrei
+- [अनंत की शुरुआत](https://thezehnapp.com/hindi/books/book-3434/): 36 min summary, by David Deutsch
+- [अपनी ज़िंदगी को डिज़ाइन करें](https://thezehnapp.com/hindi/books/book-3214/): 36 min summary, by Bill Burnett, Dave Evans
+- [अपनी मनी मशीन बनाएँ](https://thezehnapp.com/hindi/books/book-3390/): 35 min summary, by Mel H. Abraham
+- [अपने अनूठेपन को अपनाएं](https://thezehnapp.com/hindi/books/book-3215/): 34 min summary, by Felicia Day
+- [अपने एंग्जायटी वाले दिमाग को कैसे रीवायर करें](https://thezehnapp.com/hindi/books/book-3283/): 36 min summary, by Catherine M. Pittman, Phd, Elizabeth M. Karle, MLIS
+- [अपने ख्यालों की कैद से आज़ादी](https://thezehnapp.com/hindi/books/book-3377/): 33 min summary, by Jennie Allen
+- [अपने दिमाग को डिक्लटर करें](https://thezehnapp.com/hindi/books/book-3371/): 34 min summary, by S.J. Scott, Barrie Davenport
+- [अपने दिमाग को विकसित करें](https://thezehnapp.com/hindi/books/book-3303/): 35 min summary, by Joe Dispenza
+- [अपने फ़ोन से ब्रेकअप कैसे करें](https://thezehnapp.com/hindi/books/book-3416/): 36 min summary, by Catherine Price
+- [अपने बच्चों पर गुस्सा करना कैसे बंद करें](https://thezehnapp.com/hindi/books/book-3208/): 37 min summary, by Carla Naumburg
+- [अपने मस्तिष्क को बदलें, अपना जीवन बदलें](https://thezehnapp.com/hindi/books/book-3293/): 34 min summary, by Daniel G. Amen, MD
+- [अपने मेंटल मेस को साफ़ करना](https://thezehnapp.com/hindi/books/book-3295/): 34 min summary, by Caroline Leaf
+- [अपने सर्वश्रेष्ठ पर](https://thezehnapp.com/hindi/books/book-3049/): 35 min summary, by Carey Nieuwhof
+- [अपने हेटर्स को गले लगाएं](https://thezehnapp.com/hindi/books/book-3195/): 36 min summary, by Jay Baer
+- [अपूर्ण चीजों के लिए प्रेम](https://thezehnapp.com/hindi/books/book-3386/): 34 min summary, by Haemin Sunim
+- [अपूर्ण साहस](https://thezehnapp.com/hindi/books/book-3233/): 35 min summary, by Jessica Honegger
+- [अपूर्णतावादी कैसे बनें](https://thezehnapp.com/hindi/books/book-3225/): 35 min summary, by Stephen Guise
+- [अपोलो का बाण: कोरोना महामारी का स्थायी असर](https://thezehnapp.com/hindi/books/book-3068/): 34 min summary, by Nicholas A. Christakis, PhD
+- [अभिभूत: काम, प्यार और खेल जब समय न हो](https://thezehnapp.com/hindi/books/book-3428/): 36 min summary, by Brigid Schulte
+- [अमेरिकन आइकन: एलन मलली और फोर्ड को बचाने की जंग](https://thezehnapp.com/hindi/books/book-2983/): 35 min summary, by Bruce G. Hoffman
+- [अर्थशास्त्र का एक पाठ](https://thezehnapp.com/hindi/books/book-3323/): 36 min summary, by Henry Hazlitt
+- [अवेयर: उपस्थिति का विज्ञान और अभ्यास](https://thezehnapp.com/hindi/books/book-3029/): 36 min summary, by Daniel J. Siegel
+- [असली दुनिया के लिए डिज़ाइन](https://thezehnapp.com/hindi/books/book-2993/): 36 min summary, by Victor Papanek
+- [असाधारण](https://thezehnapp.com/hindi/books/book-2994/): 35 min summary, by Daniel M. Cable
+- [असीमित ग्राहक](https://thezehnapp.com/hindi/books/book-3188/): 35 min summary, by Marcus Sheridan
+- [अहिंसक संवाद](https://thezehnapp.com/hindi/books/book-3241/): 35 min summary, by Marshall B,. Rosenberg, PhD
+- [आँकड़ों का असली सच](https://thezehnapp.com/hindi/books/book-3430/): 35 min summary, by Charles Wheelan
+- [आइंस्टीन](https://thezehnapp.com/hindi/books/book-3257/): 35 min summary, by Jeff Bezos, Walter Isaacson
+- [आई सी यू](https://thezehnapp.com/hindi/books/book-3452/): 35 min summary, by Erin Diehl
+- [आई हेट यू - डोंट लीव मी](https://thezehnapp.com/hindi/books/book-3314/): 34 min summary, by Dr. Jerold J. Kreisman, MD, Hal Straus
+- [आउट ऑफ़ द क्राइसिस](https://thezehnapp.com/hindi/books/book-3361/): 37 min summary, by W. Edwards Deming
+- [आउटलिव](https://thezehnapp.com/hindi/books/book-3281/): 35 min summary, by Peter Attia, MD
+- [आज ही करें](https://thezehnapp.com/hindi/books/book-3406/): 34 min summary, by Darius Foroux
+- [आनंद का जागरण](https://thezehnapp.com/hindi/books/book-3028/): 35 min summary, by James Baraz, Shoshana Alexander
+- [आप इतने स्मार्ट हैं, तो खुश क्यों नहीं?](https://thezehnapp.com/hindi/books/book-3383/): 36 min summary, by Raj Raghunathan
+- [आपके जुनून की खोज](https://thezehnapp.com/hindi/books/book-3218/): 36 min summary, by Henri Junttila
+- [आम करोड़पति](https://thezehnapp.com/hindi/books/book-3393/): 34 min summary, by Chris Hogan
+- [आयुर्वेद: स्वयं-उपचार का विज्ञान](https://thezehnapp.com/hindi/books/book-3010/): 37 min summary, by Dr. Vasant Lad
+- [आस्क: पूछिए और जानिए ग्राहक असल में क्या खरीदना चाहता है](https://thezehnapp.com/hindi/books/book-3022/): 35 min summary, by Ryan Levesque
+- [इंडिस्ट्रैक्टेबल](https://thezehnapp.com/hindi/books/book-3423/): 35 min summary, by Nir Eyal
+- [इंस्पायर्ड](https://thezehnapp.com/hindi/books/book-3350/): 36 min summary, by Marty Cagan
+- [इकिगाई](https://thezehnapp.com/hindi/books/book-3384/): 35 min summary, by Hector Garcia, Francesc Miralles
+- [इक्कीसवीं सदी में पूँजी](https://thezehnapp.com/hindi/books/book-3033/): 36 min summary, by Thomas Piketti
+- [इक्विटी: ऐसे संगठन कैसे बनाएं जहां हर कोई आगे बढ़े](https://thezehnapp.com/hindi/books/book-3441/): 37 min summary, by Minal Bopaiah
+- [इडियट्स](https://thezehnapp.com/hindi/books/book-3265/): 36 min summary, by Laura Clery
+- [इन्फ्लुएंसर फास्ट ट्रैक](https://thezehnapp.com/hindi/books/book-3197/): 36 min summary, by Gundi Gabrielle
+- [इन्वेंट एंड वांडर](https://thezehnapp.com/hindi/books/book-3270/): 34 min summary, by Jeff Bezos, Walter Isaacson
+- [इफ़: रुडयार्ड किपलिंग के अमेरिकी वर्षों की अनकही कहानी](https://thezehnapp.com/hindi/books/book-3266/): 35 min summary, by Christopher Benfey
+- [इमोशंस रिवील्ड](https://thezehnapp.com/hindi/books/book-3301/): 36 min summary, by Paul Ekman
+- [इमोशनल इंटेलिजेंस](https://thezehnapp.com/hindi/books/book-3300/): 35 min summary, by Daniel Goleman, PhD
+- [इम्पॉसिबल टू पॉसिबल](https://thezehnapp.com/hindi/books/book-3269/): 36 min summary, by R C Bhargava
+- [इररेसिस्टिबल](https://thezehnapp.com/hindi/books/book-3315/): 34 min summary, by Adam Alter
+- [इर्रेशनल एक्सुबेरेंस](https://thezehnapp.com/hindi/books/book-3399/): 34 min summary, by Robert J. Shiller
+- [इस किताब को मत जलाओ](https://thezehnapp.com/hindi/books/book-3320/): 35 min summary, by dave rubin
+- [इसे अभी कैसे करें क्योंकि यह कहीं नहीं जा रहा](https://thezehnapp.com/hindi/books/book-3418/): 34 min summary, by Leslie Josel
+- [इसेन्शियलिज़्म](https://thezehnapp.com/hindi/books/book-3409/): 35 min summary, by Liz Wiseman, MBA, Greg McKeown, MBA
+- [ईट दैट फ्रॉग!](https://thezehnapp.com/hindi/books/book-3407/): 34 min summary, by Brian Tracy
+- [उत्कृष्टता की खोज में](https://thezehnapp.com/hindi/books/book-3077/): 37 min summary, by Thomas J. Peters, Robert H. Waterman
+- [उम्मीद कोई रणनीति नहीं है](https://thezehnapp.com/hindi/books/book-3190/): 36 min summary, by Rick Page
+- [एंग्ज़ायटी के पार](https://thezehnapp.com/hindi/books/book-3078/): 36 min summary, by Martha Beck
+- [एंटरप्रेन्योरियल नेगोशिएशन](https://thezehnapp.com/hindi/books/book-3438/): 37 min summary, by Samuel Dinnar, Lawrence Susskind
+- [एंड द बैंड प्लेड ऑन](https://thezehnapp.com/hindi/books/book-3316/): 35 min summary, by Randy Shilts
+- [एंडी वॉरहोल एक होर्डर था](https://thezehnapp.com/hindi/books/book-3060/): 35 min summary, by Claudia Kalb
+- [एआई के युग में प्रतिस्पर्धा](https://thezehnapp.com/hindi/books/book-3329/): 37 min summary, by Marco Iansiti
+- [एआई स्नेक ऑयल: कौन सा एआई असली है, कौन सा नकली](https://thezehnapp.com/hindi/books/book-3074/): 37 min summary, by Arvind Narayanan, Sayash Kapoor
+- [एक अच्छा दिन कैसे बिताएं](https://thezehnapp.com/hindi/books/book-3419/): 37 min summary, by Caroline Webb
+- [एक औरत योजना बनाती है](https://thezehnapp.com/hindi/books/book-2980/): 35 min summary, by Maye Musk
+- [एक किताब कैसे पढ़ें](https://thezehnapp.com/hindi/books/book-3420/): 33 min summary, by Mortimer J. Adler, Charles Van Doren
+- [एक दूसरा दिमाग बनाना](https://thezehnapp.com/hindi/books/book-3741/): 35 min summary, by Tiago Forte
+- [एक महत्वहीन औरत](https://thezehnapp.com/hindi/books/book-2981/): 35 min summary, by Sonia Purnell
+- [एक सुंदर, भयानक दिन!](https://thezehnapp.com/hindi/books/book-3380/): 36 min summary, by Kate Bowler, PhD
+- [एक स्टोइक के पत्र](https://thezehnapp.com/hindi/books/book-3234/): 36 min summary, by Lucius Annaeus SennecaClassics HQ
+- [एक्सट्रीम ओनरशिप](https://thezehnapp.com/hindi/books/book-3443/): 36 min summary, by Jocko Willink, Leif Babin
+- [एग्जैक्टली व्हाट टू से](https://thezehnapp.com/hindi/books/book-3439/): 35 min summary, by Phil M. Jones
+- [एचबीआर गाइड टू पर्सुएसिव प्रेजेंटेशन्स](https://thezehnapp.com/hindi/books/book-3348/): 36 min summary, by Nancy Duarte
+- [एजाइल सेलिंग](https://thezehnapp.com/hindi/books/book-3019/): 37 min summary, by Jill Conrath
+- [एडीएचडी 2.0](https://thezehnapp.com/hindi/books/book-3009/): 35 min summary, by Edward M. Hallowel, John J. Ratey
+- [एडीएचडी वाली महिलाओं के लिए एक रैडिकल गाइड](https://thezehnapp.com/hindi/books/book-3054/): 35 min summary, by Sari Solden
+- [एन्क्शियसली अटैच्ड](https://thezehnapp.com/hindi/books/book-3291/): 37 min summary, by Jessica Baum
+- [एफर्टलेस](https://thezehnapp.com/hindi/books/book-3408/): 35 min summary, by Stellan Moreira
+- [एम्पाथ](https://thezehnapp.com/hindi/books/book-3302/): 37 min summary, by Judy Dyer
+- [एलन मस्क](https://thezehnapp.com/hindi/books/book-3258/): 35 min summary, by Ashlee Vance
+- [एलीट सेल्स स्ट्रैटेजीज़](https://thezehnapp.com/hindi/books/book-3021/): 35 min summary, by Anthony Iannarino
+- [एस्केपिंग द बिल्ड ट्रैप](https://thezehnapp.com/hindi/books/book-3347/): 36 min summary, by Melissa Perri
+- [ऑफ़िस के टॉक्सिक लोग](https://thezehnapp.com/hindi/books/book-3352/): 37 min summary, by Tessa West
+- [ऑल द प्रेसिडेंट्स मेन](https://thezehnapp.com/hindi/books/book-3250/): 36 min summary, by Carl Bernstain
+- [ऑल सिक्योर](https://thezehnapp.com/hindi/books/book-2982/): 34 min summary, by Tom Satterly, Steve Jackson
+- [और यह आपको कैसा महसूस कराता है?](https://thezehnapp.com/hindi/books/book-3288/): 36 min summary, by Joshua Fletcher
+- [कंपनी ऑफ़ वन](https://thezehnapp.com/hindi/books/book-3000/): 37 min summary, by Paul Jarvis
+- [कठिन चीजें करें](https://thezehnapp.com/hindi/books/book-3212/): 34 min summary, by Steve Magness
+- [कन्वर्सेशन कसानोवा](https://thezehnapp.com/hindi/books/book-3062/): 35 min summary, by Dave Perotta
+- [कन्वर्सेशनली स्पीकिंग](https://thezehnapp.com/hindi/books/book-3213/): 35 min summary, by Alan Garner
+- [कभी अकेले खाना न खाएं](https://thezehnapp.com/hindi/books/book-3358/): 35 min summary, by Keith Ferrazzi, Tahl Raz
+- [कांट इवन: बर्नआउट जनरेशन की कहानी](https://thezehnapp.com/hindi/books/book-3319/): 34 min summary, by Anne Helen Petersen
+- [काम के बारे में नौ झूठ](https://thezehnapp.com/hindi/books/book-3468/): 37 min summary, by Marcus Buckingham, Ashley Goodball
+- [काम पर पागलपन की ज़रूरत नहीं](https://thezehnapp.com/hindi/books/book-3351/): 35 min summary, by Jason Fried, David Heinemeier Hansson
+- [काम में गुम](https://thezehnapp.com/hindi/books/book-3356/): 35 min summary, by Amelia Horgan
+- [कार्यस्थल पर चिंता](https://thezehnapp.com/hindi/books/book-2988/): 35 min summary, by Adrian Gostick, Chester Elton
+- [किलिंग सेक्रेड काउज़](https://thezehnapp.com/hindi/books/book-3401/): 35 min summary, by Garrett B. Gunderson, Stephen Palmer
+- [किसी इंसान को कैसे जानें](https://thezehnapp.com/hindi/books/book-3313/): 37 min summary, by David Brooks
+- [किसी से भी कैसे बात करें](https://thezehnapp.com/hindi/books/book-3231/): 36 min summary, by Leil Lowndes
+- [कीचड़ के बिना कमल नहीं](https://thezehnapp.com/hindi/books/book-3389/): 34 min summary, by Thich Hhat Hanh
+- [कैपिटल गेन्स](https://thezehnapp.com/hindi/books/book-3253/): 36 min summary, by Chip gaines
+- [कॉन्टेजियस: कोई चीज़ वायरल क्यों होती है](https://thezehnapp.com/hindi/books/book-3023/): 35 min summary, by Jonah Berger
+- [कॉन्शियस अनकपलिंग: बिना टूटे अलग होना](https://thezehnapp.com/hindi/books/book-3061/): 35 min summary, by Katherine Woodward Thomas
+- [कॉफ़ी के पार](https://thezehnapp.com/hindi/books/book-3012/): 35 min summary, by James Beshara, Dan Engle, MD, Katherine Haynes
+- [कॉम्प्लेक्स सेल जीतने वाली बातचीत](https://thezehnapp.com/hindi/books/book-3185/): 37 min summary, by Erik Peterson, Tim Riesterer
+- [कॉल साइन: कैओस](https://thezehnapp.com/hindi/books/book-3016/): 36 min summary, by Jim Mattis, Bing West
+- [को-इंटेलिजेंस: AI के साथ जीने और काम करने की कला](https://thezehnapp.com/hindi/books/book-3075/): 36 min summary, by Ethan Mollick
+- [कोई आपके करियर की परवाह नहीं करता](https://thezehnapp.com/hindi/books/book-3360/): 35 min summary, by Erika Ayers Badan
+- [कोचिंग फॉर परफॉर्मेंस](https://thezehnapp.com/hindi/books/book-3017/): 35 min summary, by John Whitmore
+- [कोडिपेंडेंट नो मोर](https://thezehnapp.com/hindi/books/book-3297/): 36 min summary, by Melody Beattie
+- [क्या सिर्फ मैं ही ऐसी हूँ?](https://thezehnapp.com/hindi/books/book-3271/): 34 min summary, by Miranda Hart
+- [क्रश इट!](https://thezehnapp.com/hindi/books/book-3331/): 35 min summary, by Gary Vaynerchuk
+- [क्रशिंग इट!](https://thezehnapp.com/hindi/books/book-3332/): 35 min summary, by Gary Vaynerchuk
+- [क्राइंग इन एच मार्ट](https://thezehnapp.com/hindi/books/book-3254/): 35 min summary, by Michelle Zauner
+- [क्राफ्ट इन द रियल वर्ल्ड: लेखन के अनकहे नियम](https://thezehnapp.com/hindi/books/book-3045/): 36 min summary, by Matthew Salesses
+- [क्रिएट स्पेस: भागती ज़िंदगी में ठहरने की कला](https://thezehnapp.com/hindi/books/book-3051/): 35 min summary, by Derek Draper
+- [क्रिएटिव कॉन्फिडेंस](https://thezehnapp.com/hindi/books/book-3001/): 35 min summary, by Tom Kelley, David Kelley
+- [क्रिएटिविटी, इंक।](https://thezehnapp.com/hindi/books/book-3002/): 36 min summary, by Ed Catmull, Amy Wallace
+- [क्रिबशीट: बेफिक्र परवरिश की डेटा-गाइड](https://thezehnapp.com/hindi/books/book-3007/): 35 min summary, by Emily Oster
+- [क्लेवर गर्ल फाइनेंस](https://thezehnapp.com/hindi/books/book-3391/): 36 min summary, by Bola Sokunbi
+- [क्विटर](https://thezehnapp.com/hindi/books/book-3364/): 36 min summary, by Jon Acuff
+- [ख़ुशी ही रास्ता है](https://thezehnapp.com/hindi/books/book-3379/): 35 min summary, by Wayne W. Dyer, PhD
+- [खाई पार करना](https://thezehnapp.com/hindi/books/book-2992/): 36 min summary, by Geoffrey A. Moore
+- [खुद के लिए लिलीज़ खरीदें](https://thezehnapp.com/hindi/books/book-3210/): 36 min summary, by Tara Schuster
+- [खुद को डिसरप्ट करें](https://thezehnapp.com/hindi/books/book-3334/): 37 min summary, by Jay Samit
+- [गनबत्ते! हमेशा आगे बढ़ने की जापानी कला](https://thezehnapp.com/hindi/books/book-3375/): 34 min summary, by Albert Liebermann
+- [गर्लबॉस](https://thezehnapp.com/hindi/books/book-3260/): 34 min summary, by Sophia Amoruso
+- [गुड इकोनॉमिक्स फॉर हार्ड टाइम्स](https://thezehnapp.com/hindi/books/book-3322/): 35 min summary, by Abhijit V. Banerjee, PhD, Esther Duflo, PhD
+- [गुड टू ग्रेट](https://thezehnapp.com/hindi/books/book-3448/): 35 min summary, by Jim Collins
+- [गुड वाइब्स, गुड लाइफ](https://thezehnapp.com/hindi/books/book-3376/): 36 min summary, by Vex King
+- [गुड हैबिट्स, बैड हैबिट्स](https://thezehnapp.com/hindi/books/book-3310/): 36 min summary, by Wendy Wood
+- [गेट डिफरेंट: ऐसी मार्केटिंग जो नज़रअंदाज़ न हो सके](https://thezehnapp.com/hindi/books/book-3026/): 37 min summary, by Mike Michalowicz
+- [गेटिंग थिंग्स डन](https://thezehnapp.com/hindi/books/book-3413/): 36 min summary, by David Allen
+- [गेम्स पीपल प्ले](https://thezehnapp.com/hindi/books/book-3308/): 37 min summary, by Eric Berne
+- [गैप सेलिंग](https://thezehnapp.com/hindi/books/book-3024/): 36 min summary, by Jim Keenan
+- [गैसलाइटिंग](https://thezehnapp.com/hindi/books/book-3309/): 34 min summary, by Stephanie Moulton Sarkis, PhD
+- [गो प्रो](https://thezehnapp.com/hindi/books/book-3187/): 34 min summary, by Eric Worre
+- [गो-टू बनें](https://thezehnapp.com/hindi/books/book-3184/): 39 min summary, by Theresa M. Lina
+- [गोइंग इनफिनिट](https://thezehnapp.com/hindi/books/book-3261/): 35 min summary, by Michael Lewis
+- [ग्रिट का विकास: छात्रों को असली दुनिया के लिए कैसे तैयार करें](https://thezehnapp.com/hindi/books/book-3220/): 37 min summary, by Thomas R. Hoerr, PhD
+- [ग्रोइंग अप बाइडेन: एक संस्मरण](https://thezehnapp.com/hindi/books/book-3263/): 34 min summary, by Valerie Biden Owens
+- [ग्रोथ हैकर मार्केटिंग](https://thezehnapp.com/hindi/books/book-3186/): 36 min summary, by Ryan Holiday
+- [छिपी हुई क्षमता](https://thezehnapp.com/hindi/books/book-3224/): 35 min summary, by Adam grant
+- [जबरदस्त दौलत के 13 कदम](https://thezehnapp.com/hindi/books/book-3030/): 36 min summary, by Ashwin Sanghi, Sunil Dalal
+- [जस्ट किड्स](https://thezehnapp.com/hindi/books/book-3273/): 34 min summary, by Patti Smith
+- [जस्ट वर्क](https://thezehnapp.com/hindi/books/book-3453/): 36 min summary, by Kim Scott
+- [ज़्यादा सोचना बंद करें](https://thezehnapp.com/hindi/books/book-3373/): 35 min summary, by Anne Bogel
+- [जादुई शब्द](https://thezehnapp.com/hindi/books/book-3237/): 36 min summary, by David Tim
+- [जानवर, सब्ज़ी, चमत्कार: भोजन के साथ एक साल](https://thezehnapp.com/hindi/books/book-3067/): 34 min summary, by Barbara Kingsolver, Camille Kingsolver, Steven L. Hopp, PhD
+- [जीने के लिए बेहतरीन सलाह](https://thezehnapp.com/hindi/books/book-3216/): 36 min summary, by Kevin Kelly
+- [जीवन के लिए 12 नियम](https://thezehnapp.com/hindi/books/book-3039/): 37 min summary, by Jordan B. Peterson
+- [जुनूनी बनो या औसत रहो](https://thezehnapp.com/hindi/books/book-3330/): 34 min summary, by Grant Cardone
+- [जे-ज़ी: मेड इन अमेरिका](https://thezehnapp.com/hindi/books/book-3289/): 36 min summary, by Michael Eric Dyson
+- [जैब, जैब, जैब, राइट हुक](https://thezehnapp.com/hindi/books/book-3199/): 34 min summary, by Gary Vaynerchuk
+- [जैसी मैं हूँ](https://thezehnapp.com/hindi/books/book-3727/): 34 min summary, by Cicely Tyson, Michelle Burford
+- [जॉब थेरेपी](https://thezehnapp.com/hindi/books/book-3353/): 35 min summary, by Tessa West
+- [जॉयफुल](https://thezehnapp.com/hindi/books/book-3387/): 37 min summary, by Ingrid Fetell Lee
+- [जो तुम चाहो](https://thezehnapp.com/hindi/books/book-2999/): 36 min summary, by Derek Sivers
+- [जो सबसे ज्यादा मायने रखता है वो करें](https://thezehnapp.com/hindi/books/book-3404/): 36 min summary, by Rob Shallenberger and Steve Shallenberger
+- [जोनी इव](https://thezehnapp.com/hindi/books/book-3726/): 35 min summary, by Leander Kahney
+- [झूठ पहचानने की गाइड](https://thezehnapp.com/hindi/books/book-3052/): 35 min summary, by Daniel J. Levitin
+- [टाइगर मदर का युद्ध-गीत](https://thezehnapp.com/hindi/books/book-3004/): 33 min summary, by Amy Chua
+- [टीम ऑफ़ राइवल्स](https://thezehnapp.com/hindi/books/book-3471/): 36 min summary, by Doris Kearns Goodwin, PhD
+- [डर्टी लॉन्ड्री](https://thezehnapp.com/hindi/books/book-3243/): 35 min summary, by Richard Pink & Roxanne Emery
+- [डाइट, ड्रग्स और डोपामाइन](https://thezehnapp.com/hindi/books/book-3279/): 36 min summary, by David A. Kessler
+- [डाई विद ज़ीरो](https://thezehnapp.com/hindi/books/book-3392/): 35 min summary, by Bill Perkins
+- [डायना: उनकी सच्ची कहानी उनके अपने शब्दों में](https://thezehnapp.com/hindi/books/book-3255/): 34 min summary, by Andrew Morton
+- [डिजिटल मिनिमलिज़्म](https://thezehnapp.com/hindi/books/book-3403/): 34 min summary, by Cal Newport
+- [डियरिंग ग्रेटली](https://thezehnapp.com/hindi/books/book-3211/): 35 min summary, by Brene Brown, PhD
+- [डीप वर्क: बिखराव भरी दुनिया में गहरी एकाग्रता की कला](https://thezehnapp.com/hindi/books/book-3053/): 37 min summary, by Cal Newport
+- [डू द वर्क](https://thezehnapp.com/hindi/books/book-3405/): 35 min summary, by Steven Pressfield
+- [डे ट्रेडिंग से आजीविका कैसे कमाएं](https://thezehnapp.com/hindi/books/book-3396/): 36 min summary, by Andrew Aziz, PhD
+- [डेयर टू लीड: साहस के साथ नेतृत्व](https://thezehnapp.com/hindi/books/book-3020/): 35 min summary, by Brene Brown, PhD
+- [डोंट फीड द मंकी माइंड](https://thezehnapp.com/hindi/books/book-3296/): 37 min summary, by Jennifer Shannon
+- [डोनट इकोनॉमिक्स](https://thezehnapp.com/hindi/books/book-3321/): 36 min summary, by Kate Raworth
+- [डोपामाइन डिटॉक्स](https://thezehnapp.com/hindi/books/book-3298/): 37 min summary, by Thibaut Meurisse
+- [डोपामाइन नेशन](https://thezehnapp.com/hindi/books/book-3299/): 37 min summary, by Anna Lembke, MD
+- [डोपामाइन: उम्र बढ़ने के खिलाफ एक गुप्त हथियार](https://thezehnapp.com/hindi/books/book-3429/): 34 min summary, by Eduardo Perez Mulet
+- [तेज़-तर्रार औरतों के लिए एडीएचडी](https://thezehnapp.com/hindi/books/book-3056/): 36 min summary, by Tracy Otsuka
+- [द इनोवेटर्स डीएनए](https://thezehnapp.com/hindi/books/book-3337/): 38 min summary, by Jeff H. Dyer, Hal B. Gregersen, Clayton M. Christensen
+- [द बिग वन](https://thezehnapp.com/hindi/books/book-3436/): 36 min summary, by Michael T. Osterholm, Mark Olshaker
+- [दुनिया बदलने वाले भाषण](https://thezehnapp.com/hindi/books/book-3470/): 33 min summary, by Simon Sebag Montefiore, PhD
+- [दुश्मन के साथ सहयोग](https://thezehnapp.com/hindi/books/book-2990/): 36 min summary, by Adam Kahane
+- [देकार्त की भूल](https://thezehnapp.com/hindi/books/book-3065/): 35 min summary, by Antonio Damasio
+- [दो राज्यों के बीच](https://thezehnapp.com/hindi/books/book-2987/): 35 min summary, by Suleika Jaouad
+- [दोस्त कैसे बनाएं और लोगों को कैसे प्रभावित करें](https://thezehnapp.com/hindi/books/book-3232/): 34 min summary, by Dale Carnegie
+- [दोस्त, तुम पापा बनने वाले हो!](https://thezehnapp.com/hindi/books/book-3202/): 36 min summary, by John Pfeiffer
+- [धरती पर जीवन के लिए एक एस्ट्रोनॉट की गाइड](https://thezehnapp.com/hindi/books/book-3248/): 36 min summary, by chris handfield
+- [धूम्रपान छोड़ने का आसान तरीका](https://thezehnapp.com/hindi/books/book-3272/): 36 min summary, by Allen Carr
+- [ध्यान से सुनने की कला](https://thezehnapp.com/hindi/books/book-3041/): 37 min summary, by Nixaly Leonardo, LCSW
+- [नश्वर होना: अंत में जो सच में मायने रखता है](https://thezehnapp.com/hindi/books/book-3071/): 36 min summary, by Atul Gawande, MD
+- [निकल एंड डाइम्ड](https://thezehnapp.com/hindi/books/book-3327/): 34 min summary, by Barbara Ehrenreich
+- [निर्णायक बातचीत](https://thezehnapp.com/hindi/books/book-3035/): 36 min summary, by Patterson, Grenny
+- [नेकेड इकोनॉमिक्स](https://thezehnapp.com/hindi/books/book-3326/): 35 min summary, by Charles Wheelan
+- [नेगोशिएशन हैक्स](https://thezehnapp.com/hindi/books/book-3442/): 35 min summary, by Simon Rycraft
+- [नेवर गेट अ रियल जॉब](https://thezehnapp.com/hindi/books/book-3341/): 36 min summary, by Scott Gerber, Sean Pratt
+- [नेवर लीड अलोन](https://thezehnapp.com/hindi/books/book-3466/): 36 min summary, by Keith Ferrazzi, Tahl Raz
+- [पवित्र खोज](https://thezehnapp.com/hindi/books/book-3073/): 35 min summary, by Gary Thomas
+- [पायथन के साथ बोरिंग काम को ऑटोमेट करें](https://thezehnapp.com/hindi/books/book-3328/): 35 min summary, by Al sweigart
+- [पायनियर्स](https://thezehnapp.com/hindi/books/book-3362/): 37 min summary, by Nerri Kara Sillaman
+- [पावर क्वेश्चंस](https://thezehnapp.com/hindi/books/book-3365/): 36 min summary, by Andrew Sobel, Jerold Panas
+- [पीएम इंटरव्यू को कैसे क्रैक करें](https://thezehnapp.com/hindi/books/book-3346/): 36 min summary, by Gayle Laakmann McDowel, Jackie Bavaro
+- [पीपल मैग्नेट कैसे बनें](https://thezehnapp.com/hindi/books/book-3226/): 35 min summary, by Marc Reklau
+- [पूंजीवादी घोषणापत्र](https://thezehnapp.com/hindi/books/book-3036/): 37 min summary, by Robert T. Kiyosaki
+- [पूछने में क्या हर्ज़ है](https://thezehnapp.com/hindi/books/book-3038/): 36 min summary, by Trey Gowdy
+- [पैटर्न ब्रेकर्स](https://thezehnapp.com/hindi/books/book-3342/): 34 min summary, by Mike Maples, Jr. Peter Ziebelman
+- [पैसे के मामले में होशियार बनें](https://thezehnapp.com/hindi/books/book-3395/): 37 min summary, by Tiffany Aliche
+- [प्यार के बारे में मैं जो कुछ भी जानती हूँ](https://thezehnapp.com/hindi/books/book-3245/): 33 min summary, by Dolly Alderton
+- [प्रतिस्पर्धी रणनीति](https://thezehnapp.com/hindi/books/book-2991/): 37 min summary, by Michael E. Porter, PhD
+- [प्रभाव: अनुनय का मनोविज्ञान](https://thezehnapp.com/hindi/books/book-3196/): 34 min summary, by Robert B. Cialdini
+- [प्रभावी संवाद की 4 आवश्यक कुंजियाँ](https://thezehnapp.com/hindi/books/book-3242/): 35 min summary, by Bento C. Leal III
+- [प्रभावी संवाद: साथ मिलकर बात करें, थोपें नहीं](https://thezehnapp.com/hindi/books/book-3437/): 34 min summary, by Susan Scott
+- [प्रोक्रैस्टिनेशन कैसे रोकें](https://thezehnapp.com/hindi/books/book-3421/): 34 min summary, by Steve Scott
+- [प्रोसेस!](https://thezehnapp.com/hindi/books/book-3363/): 36 min summary, by Gino Wickman, Mike Paton
+- [प्लांट-बेस्ड ऑन अ बजट](https://thezehnapp.com/hindi/books/book-3282/): 35 min summary, by Toni Okamoto
+- [प्लेटफॉर्म रेवोलुशन](https://thezehnapp.com/hindi/books/book-3343/): 37 min summary, by Geoffrey G. Parker, PhD, Marshal W. Van Alstyne, PhD, Sangeet Paul Choudari
+- [फर्स्ट मैन इन](https://thezehnapp.com/hindi/books/book-3446/): 35 min summary, by Ant Middleton
+- [फ़र्ज़ी नौकरियाँ](https://thezehnapp.com/hindi/books/book-3070/): 36 min summary, by David Graeber
+- [फ़र्स्ट थिंग्स फ़र्स्ट](https://thezehnapp.com/hindi/books/book-3411/): 35 min summary, by Stephen R. Covey, A. Roger Merrill, Rebecca R. Merrill
+- [फ़ाइंडिंग फ़्रीडम](https://thezehnapp.com/hindi/books/book-3259/): 34 min summary, by Omid Scobie, Carolyn Durand
+- [फ़ास्टर दैन नॉर्मल](https://thezehnapp.com/hindi/books/book-3304/): 34 min summary, by Peter Shankman
+- [फ़िनिश](https://thezehnapp.com/hindi/books/book-3410/): 35 min summary, by Jon Acuff
+- [फ़िश!](https://thezehnapp.com/hindi/books/book-3444/): 34 min summary, by Stephen C. Lundin, PhD, Harry Paul, John Christensen
+- [फ़्री टू फ़ोकस](https://thezehnapp.com/hindi/books/book-3412/): 36 min summary, by Michael Hyatt
+- [फीलिंग गुड](https://thezehnapp.com/hindi/books/book-3305/): 34 min summary, by David D. Burns, MD
+- [फीलिंग ग्रेट](https://thezehnapp.com/hindi/books/book-3306/): 37 min summary, by David D. Burns, MD
+- [फीलिंग्स को भाड़ में जाने दें](https://thezehnapp.com/hindi/books/book-3307/): 35 min summary, by Michael Bennett, MD, Sarah Bennett
+- [फेयर प्ले](https://thezehnapp.com/hindi/books/book-3246/): 35 min summary, by Eve Rodsky
+- [फैंटम्स इन द ब्रेन](https://thezehnapp.com/hindi/books/book-3431/): 35 min summary, by V. S. Ramachandran and Sandra Blakeslee
+- [फोकस](https://thezehnapp.com/hindi/books/book-3219/): 37 min summary, by Daniel Goleman, PhD
+- [फ्रेंड्स, लवर्स, एंड द बिग टेरिबल थिंग](https://thezehnapp.com/hindi/books/book-3262/): 34 min summary, by Matthew Perry
+- [फ्रैज़ल्ड लोगों के लिए माइंडफुलनेस गाइड](https://thezehnapp.com/hindi/books/book-3027/): 34 min summary, by Ruby Wax
+- [फ्रॉम स्ट्रेंथ टू स्ट्रेंथ](https://thezehnapp.com/hindi/books/book-3374/): 37 min summary, by Arthur C. Brooks
+- [फ्लैश बॉयज़](https://thezehnapp.com/hindi/books/book-3394/): 35 min summary, by Michael Lewis
+- [फ्लो](https://thezehnapp.com/hindi/books/book-3372/): 36 min summary, by Mihaly Csikszentmihalyi
+- [बच्चे कैसे सफल होते हैं](https://thezehnapp.com/hindi/books/book-3205/): 35 min summary, by Paul Tough
+- [बच्चों से कैसे बात करें कि वे सुनें और कैसे सुनें कि बच्चे बात करें](https://thezehnapp.com/hindi/books/book-3207/): 37 min summary, by Adele Faber
+- [बड़ी छलांग](https://thezehnapp.com/hindi/books/book-3043/): 36 min summary, by Gay Hendricks
+- [बर्न](https://thezehnapp.com/hindi/books/book-3278/): 33 min summary, by Herman Pontzer
+- [बर्नआउट](https://thezehnapp.com/hindi/books/book-3292/): 36 min summary, by Emily Nagoski, PhD, Amelia Nagoski, DMA
+- [बस खरीदते रहो](https://thezehnapp.com/hindi/books/book-3400/): 36 min summary, by NIck Maggiulli
+- [बागडोर अपने हाथ में](https://thezehnapp.com/hindi/books/book-3003/): 37 min summary, by Gino Wickman, Mike Paton
+- [बिकमिंग](https://thezehnapp.com/hindi/books/book-2984/): 35 min summary, by Michelle Obama
+- [बिग फ्रेंडशिप: हम एक-दूसरे को कैसे पास रखते हैं](https://thezehnapp.com/hindi/books/book-3059/): 35 min summary, by Aminatou Sow, Ann Friedman
+- [बिगर लीनर स्ट्रॉन्गर](https://thezehnapp.com/hindi/books/book-3276/): 36 min summary, by Michael Matthews, PhD
+- [बिज़नेस मॉडल जनरेशन](https://thezehnapp.com/hindi/books/book-3333/): 38 min summary, by Alexander Osterwalder
+- [बिटकॉइन अरबपति](https://thezehnapp.com/hindi/books/book-3032/): 35 min summary, by Ben Mezrich
+- [बिलियन डॉलर लूज़र](https://thezehnapp.com/hindi/books/book-3249/): 36 min summary, by Reeves Wiedeman
+- [बिल्ट टू लास्ट: सदियों तक टिकने वाली कंपनियाँ](https://thezehnapp.com/hindi/books/book-3015/): 35 min summary, by Jim Collison
+- [बिल्डिंग अ स्टोरीब्रांड](https://thezehnapp.com/hindi/books/book-3183/): 35 min summary, by Donald Miller
+- [बुद्ध का मस्तिष्क](https://thezehnapp.com/hindi/books/book-3370/): 34 min summary, by Richard Mendius, MD, Rick Hanson, PhD.
+- [बूस्ट!](https://thezehnapp.com/hindi/books/book-3042/): 35 min summary, by Michael Bar-Eli
+- [बेचने की कला में महारत कैसे हासिल करें](https://thezehnapp.com/hindi/books/book-3193/): 35 min summary, by Tom Hopkins
+- [बेस्ट जॉब एवर: आपका सबसे बेहतरीन काम](https://thezehnapp.com/hindi/books/book-2986/): 35 min summary, by Dr. C.K. Bray
+- [बेहतर बिज़नेस लेखन के लिए HBR गाइड](https://thezehnapp.com/hindi/books/book-2995/): 37 min summary, by Bryan A. Garner
+- [बेहतर स्ट्रेचिंग](https://thezehnapp.com/hindi/books/book-3011/): 35 min summary, by Joe Yoon
+- [बैड थेरेपी](https://thezehnapp.com/hindi/books/book-3317/): 34 min summary, by Abigail Shrier
+- [बोर्न टू रन](https://thezehnapp.com/hindi/books/book-3252/): 34 min summary, by Christopher McDougall
+- [ब्रांड्स कैसे बढ़ते हैं](https://thezehnapp.com/hindi/books/book-3192/): 35 min summary, by Prof. Byron Sharp
+- [ब्रिंगिंग अप बेबे](https://thezehnapp.com/hindi/books/book-3203/): 35 min summary, by Pamela Druckerman
+- [ब्रीफ़](https://thezehnapp.com/hindi/books/book-3345/): 37 min summary, by Joseph McCormack
+- [ब्रेन फूड](https://thezehnapp.com/hindi/books/book-3277/): 36 min summary, by Lisa Mosconi
+- [ब्रेन रूल्स](https://thezehnapp.com/hindi/books/book-3064/): 34 min summary, by John Medina
+- [ब्रैग बेटर](https://thezehnapp.com/hindi/books/book-3344/): 36 min summary, by Meredith Fineman
+- [ब्रोक मिलेनियल: पैसों की तंगी छोड़ें, ज़िंदगी सँभालें](https://thezehnapp.com/hindi/books/book-3034/): 34 min summary, by Erin Lowry
+- [ब्रोटोपिया](https://thezehnapp.com/hindi/books/book-3069/): 35 min summary, by Emily Chang
+- [ब्लड, स्वेट, एंड पिक्सल्स](https://thezehnapp.com/hindi/books/book-3251/): 35 min summary, by Jason Schreier
+- [ब्लाइंडस्पॉट](https://thezehnapp.com/hindi/books/book-3294/): 37 min summary, by Mahzarin R. Banaji, Anthony G. Greenwald
+- [भविष्य की भौतिकी](https://thezehnapp.com/hindi/books/book-3432/): 36 min summary, by Michio Kaku
+- [भावनात्मक रूप से अपरिपक्व माता-पिता की वयस्क संतान](https://thezehnapp.com/hindi/books/book-3055/): 35 min summary, by Lindsay C
+- [मनीबॉल](https://thezehnapp.com/hindi/books/book-3357/): 36 min summary, by Michael Lewis
+- [मल्टीप्लायर्स](https://thezehnapp.com/hindi/books/book-3465/): 36 min summary, by Liz Wiseman, MBA, Greg McKeown, MBA
+- [मसीही माता-पिता के लिए 1-2-3 मैजिक](https://thezehnapp.com/hindi/books/book-3201/): 35 min summary, by Thomas W
+- [माइंड मैजिक](https://thezehnapp.com/hindi/books/book-3240/): 35 min summary, by James R. Doty
+- [माइक्रोस्किल्स](https://thezehnapp.com/hindi/books/book-3359/): 38 min summary, by Adaira Landry, MD, Resa E. Lewiss, MD
+- [मास्टर्स ऑफ स्केल](https://thezehnapp.com/hindi/books/book-3339/): 35 min summary, by Reid Hoffman, June Cohen, Deron Triff
+- [मिनी हैबिट्स](https://thezehnapp.com/hindi/books/book-3426/): 35 min summary, by Stephen Guise
+- [मिलियन डॉलर वीकेंड](https://thezehnapp.com/hindi/books/book-3340/): 35 min summary, by Leah Kagan
+- [मिलियनेयर सक्सेस हैबिट्स](https://thezehnapp.com/hindi/books/book-3238/): 35 min summary, by Dean Graziosi
+- [मुश्किल बातचीत](https://thezehnapp.com/hindi/books/book-3037/): 36 min summary, by Douglas Sone, Bruce Patton, Sheila Heen, Roger Fisher
+- [मूनवॉकिंग विद आइंस्टीन](https://thezehnapp.com/hindi/books/book-3427/): 34 min summary, by Joshua Foer, BA
+- [मूव](https://thezehnapp.com/hindi/books/book-3467/): 38 min summary, by Patty Azzarello
+- [मेक टाइम](https://thezehnapp.com/hindi/books/book-3424/): 34 min summary, by Jake Knapp, John Zeratsky
+- [मेक मनी ईज़ी](https://thezehnapp.com/hindi/books/book-3402/): 36 min summary, by Lewis howes
+- [मेरे पिता के सपने](https://thezehnapp.com/hindi/books/book-3256/): 35 min summary, by Barack Obama
+- [मैं आपका इमोशनल सपोर्ट एनिमल हूँ](https://thezehnapp.com/hindi/books/book-3325/): 36 min summary, by adam corolla
+- [मैं आपको अमीर बनना सिखाऊंगा](https://thezehnapp.com/hindi/books/book-3398/): 36 min summary, by Ramit Sethi
+- [मैं इतनी ज़्यादा थक चुकी हूँ](https://thezehnapp.com/hindi/books/book-3280/): 37 min summary, by Amy Shah
+- [मैं मरना चाहती हूँ लेकिन मुझे त्तेओकबोक्की खानी है](https://thezehnapp.com/hindi/books/book-3318/): 37 min summary, by Baek Sehee
+- [मैं मलाला हूँ](https://thezehnapp.com/hindi/books/book-3267/): 34 min summary, by Malala Yousafzai, Christina Lamb
+- [मैंने इसे कैसे बनाया](https://thezehnapp.com/hindi/books/book-3335/): 34 min summary, by Guy Raz, Nils Parker
+- [मैनेज योर डे-टू-डे](https://thezehnapp.com/hindi/books/book-3425/): 36 min summary, by 99U, Jocelyn K. Glei
+- [मैनेजमेंट की उलझनों से लीडरशिप की सफलता तक](https://thezehnapp.com/hindi/books/book-3464/): 34 min summary, by Scott Jeffrey Miller
+- [यदि आप पहले नहीं हैं, तो आप आखिरी हैं](https://thezehnapp.com/hindi/books/book-3198/): 35 min summary, by Grant Cardone
+- [यूँ ही, बेवजह](https://thezehnapp.com/hindi/books/book-2985/): 35 min summary, by Woody Allen
+- [यूक्रेनी साहित्य साहस कैसे सिखाता है](https://thezehnapp.com/hindi/books/book-3324/): 36 min summary, by Maria Blindiuk
+- [रणनीतिक सोच: एक HBR गाइड](https://thezehnapp.com/hindi/books/book-2997/): 37 min summary, by Harvard Business Review
+- [रन टू विन: लीडरशिप के सबक](https://thezehnapp.com/hindi/books/book-3462/): 36 min summary, by Stephanie Schriock, Christina Reynolds
+- [रिटायरमेंट में खुश कैसे रहें](https://thezehnapp.com/hindi/books/book-3397/): 35 min summary, by Ernie J. Zelinski
+- [रिवर्क](https://thezehnapp.com/hindi/books/book-3366/): 35 min summary, by Jason Fried, David Heinemeier Hansson
+- [रिश्तों में एंग्जायटी](https://thezehnapp.com/hindi/books/book-3290/): 34 min summary, by Theresa Miller
+- [रॉबिन हुड मैथ](https://thezehnapp.com/hindi/books/book-3433/): 38 min summary, by Noah Giansuracusa
+- [लकड़ी काटो, पानी भरो](https://thezehnapp.com/hindi/books/book-3044/): 34 min summary, by Joshua Medcalf
+- [लाइववायर्ड: आपका लगातार बदलता दिमाग़](https://thezehnapp.com/hindi/books/book-3066/): 34 min summary, by David Eagleman
+- [लाल अकाल: स्टालिन का यूक्रेन पर युद्ध](https://thezehnapp.com/hindi/books/book-3014/): 35 min summary, by Anne Applebaum
+- [लिंचपिन](https://thezehnapp.com/hindi/books/book-3355/): 35 min summary, by Seth Godin
+- [लिमिटलेस माइंड](https://thezehnapp.com/hindi/books/book-3236/): 35 min summary, by Jo Boaler
+- [लीड फ्रॉम द आउटसाइड](https://thezehnapp.com/hindi/books/book-3454/): 35 min summary, by Stacey Abrams
+- [लीडरशिप](https://thezehnapp.com/hindi/books/book-3457/): 35 min summary, by Doris Kearns Goodwin, PhD
+- [लीडरशिप और आत्म-धोखा](https://thezehnapp.com/hindi/books/book-3460/): 34 min summary, by The Arbinger Institute
+- [लीडरशिप की भाषा](https://thezehnapp.com/hindi/books/book-3461/): 34 min summary, by L. David Marquet
+- [लीडरशिप नॉट बाय द बुक](https://thezehnapp.com/hindi/books/book-3458/): 34 min summary, by David Green, Bill High
+- [लीडरशिप स्ट्रेटेजी एंड टैक्टिक्स](https://thezehnapp.com/hindi/books/book-3459/): 35 min summary, by Jocko Willing
+- [लीडरशिफ्ट](https://thezehnapp.com/hindi/books/book-3456/): 35 min summary, by John C. Maxwell
+- [लीडर्स ईट लास्ट](https://thezehnapp.com/hindi/books/book-3455/): 36 min summary, by Simon Sinek
+- [लूज़रथिंक](https://thezehnapp.com/hindi/books/book-3235/): 37 min summary, by Scott Adams
+- [लेट माई पीपल गो सर्फिंग](https://thezehnapp.com/hindi/books/book-3463/): 35 min summary, by Yvon Chouinard
+- [लेटिंग गो](https://thezehnapp.com/hindi/books/book-3385/): 35 min summary, by David R. Hawkins, MD, PhD
+- [लेट्स टॉक](https://thezehnapp.com/hindi/books/book-3354/): 35 min summary, by Therese Huston, PhD
+- [लेसंस: एक सार्थक जीवन की ओर मेरा सफर](https://thezehnapp.com/hindi/books/book-3274/): 35 min summary, by Gisele Bundchen
+- [लॉस्ट एंड फाउंडर](https://thezehnapp.com/hindi/books/book-3338/): 35 min summary, by Rand Fishkin
+- [लोगों को तेज़ी से कैसे पढ़ें](https://thezehnapp.com/hindi/books/book-3312/): 37 min summary, by Patrick King
+- [लोगों को प्यार से दफ़ा कैसे करें](https://thezehnapp.com/hindi/books/book-3230/): 35 min summary, by Alba Cardalda
+- [वन अप ऑन वॉल स्ट्रीट](https://thezehnapp.com/hindi/books/book-3740/): 35 min summary, by Peter Lynch
+- [वन मिलियन फॉलोअर्स](https://thezehnapp.com/hindi/books/book-3194/): 37 min summary, by Brendan Kane
+- [वेगस नर्व की उपचार शक्ति को जगाना](https://thezehnapp.com/hindi/books/book-3008/): 37 min summary, by Stanley Rosenberg
+- [वॉल स्ट्रीट पर एक बेतरतीब सैर](https://thezehnapp.com/hindi/books/book-3031/): 37 min summary, by Burton G. Malkiel
+- [व्यापार के खेल में कैसे जीतें](https://thezehnapp.com/hindi/books/book-3336/): 35 min summary, by Mark Cuban
+- [शांत](https://thezehnapp.com/hindi/books/book-3369/): 35 min summary, by Fearne Cotton
+- [शांत रहो](https://thezehnapp.com/hindi/books/book-3058/): 34 min summary, by Dr. Jill Weber, PhD
+- [शुक्रवार तक एक नया बच्चा](https://thezehnapp.com/hindi/books/book-3206/): 36 min summary, by Kevin Leman
+- [शुरुआती लोगों के लिए माइंडफुलनेस](https://thezehnapp.com/hindi/books/book-3388/): 36 min summary, by Jon Kabat-Zinn
+- [शून्य तक पहुँचना: महत्वपूर्ण रिश्तों में टकराव कैसे सुलझाएं](https://thezehnapp.com/hindi/books/book-3247/): 36 min summary, by Jayson Gaddis
+- [संख्याओं के लिए दिमाग़](https://thezehnapp.com/hindi/books/book-3048/): 37 min summary, by Barbara Oakley
+- [संभावना को चुनो](https://thezehnapp.com/hindi/books/book-2989/): 36 min summary, by Sukhinder Singh Cassidy
+- [सचेत नेतृत्व](https://thezehnapp.com/hindi/books/book-3018/): 37 min summary, by John Mackey, Steve McIntosh, Carter Phipps
+- [सच्चे इरादे से कैसे सुनें](https://thezehnapp.com/hindi/books/book-3228/): 34 min summary, by Patrick King
+- [सफलता की तरह सोचो, सफलता की तरह जियो](https://thezehnapp.com/hindi/books/book-3040/): 34 min summary, by Steve Harvey
+- [सफलता के लिए साँस लें](https://thezehnapp.com/hindi/books/book-3368/): 35 min summary, by Sandy Abrams
+- [सब कुछ बर्बाद है](https://thezehnapp.com/hindi/books/book-3217/): 37 min summary, by Mark Manson
+- [सबसे पहले सारे नियम तोड़ दो](https://thezehnapp.com/hindi/books/book-3447/): 36 min summary, by Marcus Buckingham, Curt Coffman
+- [सभी मार्केटर झूठे होते हैं](https://thezehnapp.com/hindi/books/book-3181/): 34 min summary, by Seth Godin
+- [समय प्रबंधन के 15 राज़ जो सफल लोग जानते हैं](https://thezehnapp.com/hindi/books/book-3046/): 36 min summary, by Kevin Kruse
+- [समृद्ध सलाहकार](https://thezehnapp.com/hindi/books/book-2976/): 37 min summary, by Taylor Welch
+- [सारा आनंद, कोई मज़ा नहीं](https://thezehnapp.com/hindi/books/book-3005/): 34 min summary, by Esther Wojcicki
+- [सार्थक काम कैसे खोजें](https://thezehnapp.com/hindi/books/book-2998/): 36 min summary, by Roman Krznaric
+- [साहसिक बातचीत](https://thezehnapp.com/hindi/books/book-3445/): 37 min summary, by Susan Scott
+- [सिक्स-फिगर कमाने वाली महिलाओं के रहस्य](https://thezehnapp.com/hindi/books/book-3367/): 36 min summary, by Barbara Stanny
+- [सीधी-सादी लड़कियां कॉर्नर ऑफिस तक नहीं पहुंचतीं](https://thezehnapp.com/hindi/books/book-3239/): 36 min summary, by Lois P. Frankl
+- [सुपरफोरकास्टिंग](https://thezehnapp.com/hindi/books/book-3435/): 36 min summary, by Philip E. Tetlock, PhD, Ten Gardner
+- [सेक्सुअल डिटॉक्स](https://thezehnapp.com/hindi/books/book-3469/): 35 min summary, by Tim Challies
+- [स्ट्रांग माइंड्स](https://thezehnapp.com/hindi/books/book-3286/): 35 min summary, by Noel Brick
+- [स्पार्क](https://thezehnapp.com/hindi/books/book-3285/): 33 min summary, by John J. Ratey & Eric Hagerman
+- [स्लीप स्मार्टर](https://thezehnapp.com/hindi/books/book-3284/): 34 min summary, by Shawn Stevenson
+- [स्वयं तक वापसी का रास्ता](https://thezehnapp.com/hindi/books/book-3072/): 35 min summary, by Ian Morgan Cron, Suzanne Stabile
+- [हज़ार दिमाग़: बुद्धिमत्ता का नया सिद्धांत](https://thezehnapp.com/hindi/books/book-3063/): 39 min summary, by Jeff Hawkins
+- [हम कैसे सीखते हैं](https://thezehnapp.com/hindi/books/book-3415/): 36 min summary, by Benedict Carey
+- [हमेशा भूखे?](https://thezehnapp.com/hindi/books/book-3275/): 35 min summary, by David Ludwig, MD, PhD
+- [हर किसी के साथ कैसे निभाएं](https://thezehnapp.com/hindi/books/book-3227/): 37 min summary, by Catherine Stothart
+- [हर पुरुष का युद्ध](https://thezehnapp.com/hindi/books/book-3244/): 36 min summary, by Stephen Arterburn and Fred Stoeker with Mike Yorkey
+- [हर्डिंग टाइगर्स](https://thezehnapp.com/hindi/books/book-3449/): 36 min summary, by Todd Henry
+- [हसल हार्डर हसल स्मार्टर](https://thezehnapp.com/hindi/books/book-3264/): 35 min summary, by Curtis “50 Cent” Jackson
+- [हां तक कैसे पहुंचें](https://thezehnapp.com/hindi/books/book-3440/): 35 min summary, by Roger Fisher, WIlliam Ury, Bruce Patton
+- [हाइपरफोकस](https://thezehnapp.com/hindi/books/book-3422/): 35 min summary, by Chris Balley
+- [हाई आउटपुट मैनेजमेंट](https://thezehnapp.com/hindi/books/book-3451/): 37 min summary, by Andrew S. Grove
+- [हाई परफॉरमेंस हैबिट्स](https://thezehnapp.com/hindi/books/book-3417/): 36 min summary, by ake Knapp, John Zeratsky, Braden Kowitz
+- [हाई रोड लीडरशिप](https://thezehnapp.com/hindi/books/book-3450/): 34 min summary, by John C. Maxwell
+- [हाउ टू बी अ पीपल मैग्नेट](https://thezehnapp.com/hindi/books/book-3223/): 35 min summary, by Leil Lowndes
+- [हाउ टू बी अ बाउस](https://thezehnapp.com/hindi/books/book-3222/): 35 min summary, by Lilly Singh
+- [हाउ टू विंटर](https://thezehnapp.com/hindi/books/book-3382/): 35 min summary, by Kari Leibowitz, PhD
+- [हाउ टू स्टॉप फीलिंग लाइक शिट](https://thezehnapp.com/hindi/books/book-3221/): 34 min summary, by Andrea Owen
+- [हार्डकोर सेल्फ हेल्प](https://thezehnapp.com/hindi/books/book-3311/): 35 min summary, by Robert Duff, PhD
+- [हिट मेकर्स](https://thezehnapp.com/hindi/books/book-3191/): 34 min summary, by Derek Thompson
+- [हुक्ड](https://thezehnapp.com/hindi/books/book-3189/): 34 min summary, by Nir Eyal
+- [हैंड्स फ्री ममा](https://thezehnapp.com/hindi/books/book-3204/): 35 min summary, by Rachel Macy Stafford
+- [हैपियर आवर](https://thezehnapp.com/hindi/books/book-3378/): 35 min summary, by Cassie Holmes, PhD
+- [हैबिट स्टैकिंग](https://thezehnapp.com/hindi/books/book-3414/): 37 min summary, by S.J. Scott
+- [हैमिल्टन: एक क्रांति](https://thezehnapp.com/hindi/books/book-3013/): 36 min summary, by Lin-Manuel Miranda, Jeremy McCarter
+- [हैविली मेडिटेटेड](https://thezehnapp.com/hindi/books/book-3381/): 37 min summary, by Dave Asprey
+- [ह्यूमर, सीरियसली](https://thezehnapp.com/hindi/books/book-3076/): 35 min summary, by Dr. Jennifer Aaker
+- [९० सेकंड में लोगों का दिल कैसे जीतें](https://thezehnapp.com/hindi/books/book-3229/): 38 min summary, by Nicholas Boothman
+
+## Free full book summaries
+
+These pages carry Zehn's complete chapter-by-chapter summary as free text:
+- https://thezehnapp.com/ru/books/book-752/
+- https://thezehnapp.com/ru/books/book-2158/
+- https://thezehnapp.com/ar/books/book-1445/
+- https://thezehnapp.com/ar/books/book-844/
+- https://thezehnapp.com/ar/books/book-2157/
+- https://thezehnapp.com/ar/books/book-1765/
