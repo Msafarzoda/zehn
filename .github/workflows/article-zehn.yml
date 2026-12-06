@@ -1,0 +1,38 @@
+name: Article Zehn
+# Publishes one queued article every Monday (from the article-queue branch), then rebuilds the site and pings Bing/Yandex.
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # Mondays 06:00 UTC (10:00 Dubai)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: article-queue
+          path: queue_branch
+      - id: pub
+        run: python3 .github/scripts/publish_queue.py
+      - if: steps.pub.outputs.url != ''
+        run: |
+          rm -rf queue_branch
+          git config user.name "Article Zehn"
+          git config user.email "support@thezehnapp.com"
+          git add -A
+          git commit -m "Article Zehn: publish ${{ steps.pub.outputs.url }}"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+          sleep 90
+          KEY=9da3fabf054f92b31feccff49a3093e4
+          URL="https://thezehnapp.com${{ steps.pub.outputs.url }}"
+          for E in https://api.indexnow.org/indexnow https://yandex.com/indexnow; do
+            curl -s -o /dev/null -w "$E %{http_code}\n" -X POST "$E" -H 'Content-Type: application/json; charset=utf-8' \
+              -d "{\"host\":\"thezehnapp.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://thezehnapp.com/$KEY.txt\",\"urlList\":[\"$URL\"]}"
+          done
+        env:
+          GH_TOKEN: ${{ github.token }}
