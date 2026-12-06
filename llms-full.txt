@@ -36,7 +36,7 @@ Zehn (pronounced “Zen”) is a book summary app for iPhone and Android. It tur
 
 - Summaries: nonfiction books as audio with synced text, and as text, 15–20 minutes a book.
 - Ask AI: a chat inside every book that answers questions about that book, in the reader's language.
-- AI Chat tab: an everyday AI chat with a model picker (Claude, Gemini, DeepSeek, Grok on the yearly plan) and AI personas: Business Mentor, Money Coach, Productivity Coach, Mindfulness Guide, Psychologist, Negotiator, Language Tutor, Leadership Mentor, Science Explainer.
+- AI Chat tab: an everyday AI chat with a model picker (Claude, Gemini, DeepSeek, Grok on the yearly plan) and AI personas: Business Mentor, Money Coach, Productivity Coach, Mindfulness Guide, Psychologist, Negotiator, Leadership Mentor, Nutritionist, Storyteller, Science Explainer, Language Tutor. It can also see images: send a photo and ask about it.
 - Book Club tab: topic clubs (for example Calm Club) where readers post their thoughts, reply in comments, take challenges and see a leaderboard.
 - Library, streaks and daily goals, offline listening on Pro.
 
