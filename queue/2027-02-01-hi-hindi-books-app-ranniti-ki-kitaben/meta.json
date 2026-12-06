@@ -1,7 +1,7 @@
 {
  "url": "/hindi/blog/hindi-books-app-ranniti-ki-kitaben/",
  "index": "hindi/blog/index.html",
- "card": "                <a href=\"/hindi/blog/hindi-books-app-ranniti-ki-kitaben/\" class=\"post-card\">\n                    <div class=\"post-meta\"><span class=\"tag\">गाइड</span><span>4 मिनट</span></div>\n                    <h2>रणनीति की किताबें: अच्छी रणनीति क्या होती है?</h2>\n                    <p>रणनीति की किताबें हिंदी में कैसे चुनें और किस क्रम में पढ़ें। अच्छी रणनीति क्या होती है, कौन सी किताब कब काम आती है और सार कैसे परखें, यह यहाँ है।</p>\n                    <span class=\"post-read\">पढ़ें →</span>\n                </a>",
+ "card": "                <a href=\"/hindi/blog/hindi-books-app-ranniti-ki-kitaben/\" class=\"post-card\">\n                    <div class=\"post-meta\"><span class=\"tag\">गाइड</span><span>4 मिनट</span></div>\n                    <h2>रणनीति की किताबें: अच्छी रणनीति क्या होती है?</h2>\n                    <p>रणनीति की किताबें हिंदी में कैसे चुनें और किस क्रम में पढ़ें। अच्छी रणनीति क्या है, कौन सी किताब कब काम आती है और सार से अच्छे फ़ैसले कैसे लें, यह यहाँ है।</p>\n                    <span class=\"post-read\">पढ़ें →</span>\n                </a>",
  "requires": [
   "/hindi/ai-chat/",
   "/hindi/books/book-2989/",

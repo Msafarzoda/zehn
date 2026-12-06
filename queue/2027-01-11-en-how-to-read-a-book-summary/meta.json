@@ -1,7 +1,7 @@
 {
  "url": "/blog/how-to-read-a-book-summary/",
  "index": "blog/index.html",
- "card": "                <a href=\"/blog/how-to-read-a-book-summary/\" class=\"post-card\">\n                    <div class=\"post-meta\"><span class=\"tag\">Guide</span><span>4 min read</span></div>\n                    <h2>How to Read a Book Summary (and When Not To)</h2>\n                    <p>A book summary works best as a map. Learn a simple 20-minute method, which books summaries serve well, and when you should read the full book instead.</p>\n                    <span class=\"post-read\">Read article</span>\n                </a>",
+ "card": "                <a href=\"/blog/how-to-read-a-book-summary/\" class=\"post-card\">\n                    <div class=\"post-meta\"><span class=\"tag\">Guide</span><span>4 min read</span></div>\n                    <h2>How to Read a Book Summary (and When Not To)</h2>\n                    <p>Learn a simple 20-minute listening method to remember a book&#x27;s key ideas, put one idea to work each week, and use Ask AI on any chapter or word.</p>\n                    <span class=\"post-read\">Read article</span>\n                </a>",
  "requires": [
   "/en/books/a-mind-for-numbers/",
   "/en/books/deep-work/",

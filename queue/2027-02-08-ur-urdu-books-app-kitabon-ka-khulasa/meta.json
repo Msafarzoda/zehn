@@ -1,7 +1,7 @@
 {
  "url": "/urdu/blog/urdu-books-app-kitabon-ka-khulasa/",
  "index": "urdu/blog/index.html",
- "card": "                <a href=\"/urdu/blog/urdu-books-app-kitabon-ka-khulasa/\" class=\"post-card\">\n                    <div class=\"post-meta\"><span class=\"tag\">گائیڈ</span><span>4 منٹ</span></div>\n                    <h2>Urdu books app: کتابوں کا خلاصہ کیسے پڑھیں اور یاد کیسے رکھیں</h2>\n                    <p>اردو میں کتابوں کا خلاصہ کیسے پڑھیں اور یاد کیسے رکھیں۔ بیس منٹ کا آسان طریقہ، دو مثالی کتابیں اور یہ جاننا کہ پوری کتاب کب پڑھنا ضروری ہے، یہاں دیکھیں۔</p>\n                    <span class=\"post-read\">پڑھیں ←</span>\n                </a>",
+ "card": "                <a href=\"/urdu/blog/urdu-books-app-kitabon-ka-khulasa/\" class=\"post-card\">\n                    <div class=\"post-meta\"><span class=\"tag\">گائیڈ</span><span>4 منٹ</span></div>\n                    <h2>Urdu books app: کتابوں کا خلاصہ کیسے پڑھیں اور یاد کیسے رکھیں</h2>\n                    <p>اردو میں کتابوں کا خلاصہ کیسے پڑھیں اور یاد کیسے رکھیں۔ 15 سے 20 منٹ کا آسان طریقہ، دو مثالی کتابیں اور Ask AI سے سوال پوچھنے کا طریقہ، یہاں دیکھیں۔</p>\n                    <span class=\"post-read\">پڑھیں ←</span>\n                </a>",
  "requires": [
   "/urdu/ask-ai/",
   "/urdu/books/book-2650/",
