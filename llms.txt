@@ -205,7 +205,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [Eat that frog!](https://thezehnapp.com/en/books/eat-that-frog/): 17 min summary, by Brian Tracy
 - [Economics in One Lesson](https://thezehnapp.com/en/books/economics-in-one-lesson/): 24 min summary, by Henry Hazlitt
 - [Effortless](https://thezehnapp.com/en/books/effortless/): 15 min summary, by Stellan Moreira
-- [Einstein](https://thezehnapp.com/en/books/einstein/): 16 min summary, by Jeff Bezos, Walter Isaacson
+- [Einstein](https://thezehnapp.com/en/books/einstein/): 16 min summary, by Walter Isaacson
 - [Elite Sales Strategies](https://thezehnapp.com/en/books/elite-sales-strategies/): 23 min summary, by Anthony Iannarino
 - [Elon Musk](https://thezehnapp.com/en/books/elon-musk/): 15 min summary, by Ashlee Vance
 - [Embrace Your Weird](https://thezehnapp.com/en/books/embrace-your-weird/): 15 min summary, by Felicia Day
@@ -549,7 +549,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [Stay Positive](https://thezehnapp.com/en/books/stay-positive/): 18 min summary, by Jon Gordon, Daniel Decker
 - [Stay Sexy Don't Get Murdered](https://thezehnapp.com/en/books/stay-sexy-don-t-get-murdered/): 15 min summary, by Karen Kilgariff, Georgia Hardstark
 - [Steal Like an Artist](https://thezehnapp.com/en/books/steal-like-an-artist/): 12 min summary, by Austin Kleon
-- [Steve Jobs](https://thezehnapp.com/en/books/steve-jobs/): 14 min summary, by Jeff Bezos, Walter Isaacson
+- [Steve Jobs](https://thezehnapp.com/en/books/steve-jobs/): 14 min summary, by Walter Isaacson
 - [Stop Checking Your Likes](https://thezehnapp.com/en/books/stop-checking-your-likes/): 13 min summary, by Susie Moore
 - [Stop Overthinking](https://thezehnapp.com/en/books/stop-overthinking/): 20 min summary, by Nick Trenton, MA
 - [Stop Self-Sabotage](https://thezehnapp.com/en/books/stop-self-sabotage/): 14 min summary, by Dr. Judy Ho
@@ -1490,7 +1490,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [Стань профи](https://thezehnapp.com/ru/books/book-581/): 19 min summary, by Эрик Ворре
 - [Стартап вашей жизни (Переработанное и дополненное издание)](https://thezehnapp.com/ru/books/book-811/): 18 min summary, by Рид Хоффман, Бен Касноча
 - [Стартап за 7 дней](https://thezehnapp.com/ru/books/book-747/): 20 min summary, by Дэн Норрис
-- [Стив Джобс](https://thezehnapp.com/ru/books/book-1963/): 21 min summary, by Jeff Bezos, Walter Isaacson
+- [Стив Джобс](https://thezehnapp.com/ru/books/book-1963/): 21 min summary, by Walter Isaacson
 - [Стоп самосаботаж](https://thezehnapp.com/ru/books/book-2027/): 19 min summary, by Dr. Judy Ho
 - [Стратегия голубого океана](https://thezehnapp.com/ru/books/book-545/): 20 min summary, by В. Чан Ким
 - [Стратегия и тактика лидерства](https://thezehnapp.com/ru/books/book-654/): 26 min summary, by Джоко Уиллинк
@@ -1577,7 +1577,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [Школа жизни](https://thezehnapp.com/ru/books/book-1400/): 20 min summary, by Ален де Боттон
 - [Шум](https://thezehnapp.com/ru/books/book-1123/): 21 min summary, by Дэниел Канеман, PhD, Оливье Сибони, PhD, Касс Р. Санстейн
 - [Эволюция мозга](https://thezehnapp.com/ru/books/book-2104/): 18 min summary, by Joe Dispenza
-- [Эйнштейн](https://thezehnapp.com/ru/books/book-1940/): 22 min summary, by Jeff Bezos, Walter Isaacson
+- [Эйнштейн](https://thezehnapp.com/ru/books/book-1940/): 22 min summary, by Walter Isaacson
 - [Экономика «бархатного каната»](https://thezehnapp.com/ru/books/book-825/): 21 min summary, by Нельсон Д. Шварц
 - [Экономика за один урок](https://thezehnapp.com/ru/books/book-1592/): 18 min summary, by Генри Хэзлитт
 - [Экономика пончика](https://thezehnapp.com/ru/books/book-1591/): 20 min summary, by Кейт Раворт
@@ -1617,7 +1617,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [آلة المبيعات المثالية](https://thezehnapp.com/ar/books/book-2309/): 19 min summary, by Chet Holmes
 - [آمن تماماً](https://thezehnapp.com/ar/books/book-1871/): 19 min summary, by Tom Satterly, Steve Jackson
 - [آندي وارهول كان مكتنزاً](https://thezehnapp.com/ar/books/book-2539/): 20 min summary, by Claudia Kalb
-- [آينشتاين](https://thezehnapp.com/ar/books/book-1879/): 20 min summary, by Jeff Bezos, Walter Isaacson
+- [آينشتاين](https://thezehnapp.com/ar/books/book-1879/): 20 min summary, by Walter Isaacson
 - [أبناء الآباء غير الناضجين عاطفيًا](https://thezehnapp.com/ar/books/book-960/): 24 min summary, by ليندسي سي
 - [أبي الغني أبي الفقير](https://thezehnapp.com/ar/books/book-2565/): 21 min summary, by Robert T. Kiyosaki
 - [أتقن فن العرض والإقناع](https://thezehnapp.com/ar/books/book-1408/): 25 min summary, by Oren Klaff
@@ -2110,7 +2110,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [ساعة أكثر سعادة](https://thezehnapp.com/ar/books/book-2410/): 18 min summary, by Cassie Holmes, PhD
 - [ساعتان رائعتان](https://thezehnapp.com/ar/books/book-2483/): 19 min summary, by Josh Davis, PhD.
 - [سبرينت](https://thezehnapp.com/ar/books/book-2440/): 24 min summary, by Jake Knapp, John Zeratsky, Braden Kowitz
-- [ستيف جوبز](https://thezehnapp.com/ar/books/book-1904/): 21 min summary, by Jeff Bezos, Walter Isaacson
+- [ستيف جوبز](https://thezehnapp.com/ar/books/book-1904/): 21 min summary, by Walter Isaacson
 - [سحر الإيمان](https://thezehnapp.com/ar/books/book-2463/): 28 min summary, by Claude M. Bristol
 - [سحر العقل](https://thezehnapp.com/ar/books/book-2599/): 23 min summary, by James R. Doty
 - [سحق المنافسة](https://thezehnapp.com/ar/books/book-2251/): 22 min summary, by Gary Vaynerchuk
@@ -2444,7 +2444,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [ADHD کی حامل خواتین کے لیے ایک انقلابی رہنما](https://thezehnapp.com/urdu/books/book-3100/): 28 min summary, by Sari Solden
 - [آؤ بات کریں](https://thezehnapp.com/urdu/books/book-3734/): 28 min summary, by Therese Huston, PhD
 - [آؤٹ لیو: طویل العمری کا سائنس اور فن](https://thezehnapp.com/urdu/books/book-3576/): 29 min summary, by Peter Attia, MD
-- [آئن سٹائن](https://thezehnapp.com/urdu/books/book-3548/): 29 min summary, by Jeff Bezos, Walter Isaacson
+- [آئن سٹائن](https://thezehnapp.com/urdu/books/book-3548/): 29 min summary, by Walter Isaacson
 - [آئن سٹائن کے ساتھ چاند پر چہل قدمی](https://thezehnapp.com/urdu/books/book-3698/): 29 min summary, by Joshua Foer, BA
 - [آج ہی کریں](https://thezehnapp.com/urdu/books/book-3684/): 29 min summary, by Darius Foroux
 - [آسان](https://thezehnapp.com/urdu/books/book-3687/): 31 min summary, by Stellan Moreira
@@ -2864,7 +2864,7 @@ Pricing: a free forever plan with 1 free book a day (no AI features). Zehn Pro (
 - [असीमित ग्राहक](https://thezehnapp.com/hindi/books/book-3188/): 35 min summary, by Marcus Sheridan
 - [अहिंसक संवाद](https://thezehnapp.com/hindi/books/book-3241/): 35 min summary, by Marshall B,. Rosenberg, PhD
 - [आँकड़ों का असली सच](https://thezehnapp.com/hindi/books/book-3430/): 35 min summary, by Charles Wheelan
-- [आइंस्टीन](https://thezehnapp.com/hindi/books/book-3257/): 35 min summary, by Jeff Bezos, Walter Isaacson
+- [आइंस्टीन](https://thezehnapp.com/hindi/books/book-3257/): 35 min summary, by Walter Isaacson
 - [आई सी यू](https://thezehnapp.com/hindi/books/book-3452/): 35 min summary, by Erin Diehl
 - [आई हेट यू - डोंट लीव मी](https://thezehnapp.com/hindi/books/book-3314/): 34 min summary, by Dr. Jerold J. Kreisman, MD, Hal Straus
 - [आउट ऑफ़ द क्राइसिस](https://thezehnapp.com/hindi/books/book-3361/): 37 min summary, by W. Edwards Deming
