@@ -41,6 +41,11 @@
     @media (max-width:640px) { .wrap { padding:0 16px; } .nav { padding:16px; } }
     h1 { font-size:clamp(28px,5vw,44px); font-weight:800; letter-spacing:-.03em; margin:48px 0 14px; line-height:1.15; }
     .intro { font-size:16px; line-height:1.7; color:var(--text-dim); max-width:760px; }
+    .zq { position:sticky; top:0; z-index:5; padding:10px 0; background:var(--bg,#03212e); }
+    .zq input { width:100%; box-sizing:border-box; font:inherit; font-size:16px; color:#fff; background:rgba(234,243,248,.06); border:1px solid var(--line); border-radius:14px; padding:13px 16px; outline:none; }
+    .zq input:focus { border-color:var(--green); }
+    .zq-none { color:var(--text-dim,#9db4c0); margin:18px 0; }
+    .card[hidden], main h2[hidden], .grid[hidden], .cats[hidden] { display:none !important; }
     .cats { display:flex; flex-wrap:wrap; gap:8px; margin:28px 0 8px; }
     .cats a { font-size:13px; font-weight:600; color:var(--text); border:1px solid var(--line); background:rgba(234,243,248,.04); padding:8px 14px; border-radius:999px; }
     .cats a:hover { border-color:var(--green); color:var(--green); }
@@ -61,13 +66,15 @@
 </head>
 <body>
 <nav class="nav">
-  <a href="/tj/" class="nav-logo">Zehn</a>
-  <a href="/tj/" class="nav-cta">Барномаи Zehn-ро боргирӣ кунед</a>
+  <a href="/tj/" class="nav-logo" style="display:flex;align-items:center;gap:9px;color:#fff"><svg viewBox="0 0 400 400" width="30" height="30" aria-hidden="true"><rect width="400" height="400" rx="108" fill="#82FF7F"/><g transform="translate(60,60) scale(11.6)" fill="#03212E"><rect x="3" y="4" width="18" height="3.4" rx="1.7"/><rect x="3" y="10.3" width="18" height="3.4" rx="1.7" transform="rotate(-32 12 12)"/><rect x="3" y="16.6" width="18" height="3.4" rx="1.7"/></g></svg><span>Zehn</span></a>
+  <a href="/tj/#get" class="nav-cta" data-get="catalog_header">Барномаи Zehn-ро боргирӣ кунед</a>
 </nav>
 <main class="wrap">
   <h1>Хулосаи китобҳо бо забони тоҷикӣ</h1>
   <p class="intro">37 хулосаи китоб бо забони тоҷикӣ: дар 15–20 дақиқа гӯш кунед ё хонед. Ҳар китоб матни ҳамоҳанг ва чати «Аз ИИ пурсед» дорад, ки ҳамон китобро медонад.</p>
   <div class="cats"><a href="#personal-development">Рушди шахсӣ · 11</a><a href="#biography-memoir">Тарҷумаи ҳол ва ёддоштҳо · 4</a><a href="#family">Оила · 4</a><a href="#money-investments">Пул ва сармоягузорӣ · 4</a><a href="#psychology">Равоншиносӣ · 4</a><a href="#leadership">Роҳбарӣ · 2</a><a href="#productivity">Маҳсулнокӣ · 2</a><a href="#relationships">Муносибатҳо · 2</a><a href="#career-business">Касб ва тиҷорат · 1</a><a href="#entrepreneurship">Соҳибкорӣ · 1</a><a href="#fiction">Адабиёти бадеӣ · 1</a><a href="#mindfulness-happiness">Ҳушёрӣ ва хушбахтӣ · 1</a></div>
+  <div class="zq"><input type="search" id="zq" placeholder="Ҷустуҷӯ аз рӯи ном ё муаллиф" aria-label="Ҷустуҷӯ аз рӯи ном ё муаллиф" autocomplete="off" /></div>
+  <p class="zq-none" hidden>Ҳеҷ чиз ёфт нашуд. Калимаи дигарро санҷед.</p>
 <h2 id="personal-development">Рушди шахсӣ<small>11</small></h2>
 <div class="grid">
 <a class="card" href="/tg/books/365/"><img src="/books/covers/thumbs/books-38.webp" alt="365 рӯзи бе экран — муқоваи китоб" loading="eager" width="240" height="320" /><b>365 рӯзи бе экран</b><span>Intellect AI · 13 дақиқа</span></a>
@@ -147,5 +154,17 @@
   <div>© 2026 Safari Group. All rights reserved.</div>
   <div><a href="/tj/privacy/">Махфият</a><a href="/tj/terms/">Шартҳо</a><a href="/tj/support/">Дастгирӣ</a></div>
 </footer>
+<script>(function(){var q=document.getElementById('zq');if(!q)return;var cards=[].slice.call(document.querySelectorAll('.card')),
+hs=[].slice.call(document.querySelectorAll('main h2')),none=document.querySelector('.zq-none'),cats=document.querySelector('.cats');
+cards.forEach(function(c){c._t=c.textContent.toLowerCase()});
+q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=!v||c._t.indexOf(v)>-1;c.hidden=!ok;if(ok)n++});
+hs.forEach(function(h){var g=h.nextElementSibling;if(!g||!g.classList.contains('grid'))return;var any=[].some.call(g.children,function(c){return !c.hidden});h.hidden=g.hidden=!any});
+none.hidden=n>0;cats.hidden=!!v})})();</script>
+<script id="zx-js">(function(){var u=navigator.userAgent,s=(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))?'IOS':/Android/.test(u)?'PLAY':'';
+document.querySelectorAll('[data-get]').forEach(function(a){if(s){a.href=s==='IOS'?'https://apps.apple.com/app/id6759160035':'https://play.google.com/store/apps/details?id=com.audiobook.zehn';a.target='_blank';a.rel='noopener'}
+a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','download_click',{platform:s||'web',location:a.dataset.get,lang:document.documentElement.lang})})});
+var bar=document.querySelector('.zx-bar');if(!bar||!('IntersectionObserver' in window))return;var vis=0,boxes=document.querySelectorAll('.zx-cta,.download-section');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){vis+=e.isIntersecting?1:-1;if(vis<0)vis=0});upd()});boxes.forEach(function(b){io.observe(b)});
+function upd(){bar.classList.toggle('on',scrollY>520&&!vis)}addEventListener('scroll',upd,{passive:true})})();</script>
 </body>
 </html>

@@ -91,8 +91,8 @@
 </head>
 <body>
     <nav class="nav">
-        <a href="/" class="nav-logo"><span class="nav-logo-box">Z</span>zehn</a>
-        <a href="/en/" class="nav-cta">Download Now</a>
+        <a href="/" class="nav-logo"><svg viewBox="0 0 400 400" width="30" height="30" aria-hidden="true"><rect width="400" height="400" rx="108" fill="#82FF7F"/><g transform="translate(60,60) scale(11.6)" fill="#03212E"><rect x="3" y="4" width="18" height="3.4" rx="1.7"/><rect x="3" y="10.3" width="18" height="3.4" rx="1.7" transform="rotate(-32 12 12)"/><rect x="3" y="16.6" width="18" height="3.4" rx="1.7"/></g></svg><span style="font-weight:800;color:#fff">Zehn</span></a>
+        <a href="/en/" class="nav-cta" data-get="old_page_header">Download Now</a>
     </nav>
     <main>
       <div class="article-wrap">
@@ -220,4 +220,10 @@
             <a href="/en/">Home</a>
         </div>
     </div></footer>
+<script id="zx-js">(function(){var u=navigator.userAgent,s=(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))?'IOS':/Android/.test(u)?'PLAY':'';
+document.querySelectorAll('[data-get]').forEach(function(a){if(s){a.href=s==='IOS'?'https://apps.apple.com/app/id6759160035':'https://play.google.com/store/apps/details?id=com.audiobook.zehn';a.target='_blank';a.rel='noopener'}
+a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','download_click',{platform:s||'web',location:a.dataset.get,lang:document.documentElement.lang})})});
+var bar=document.querySelector('.zx-bar');if(!bar||!('IntersectionObserver' in window))return;var vis=0,boxes=document.querySelectorAll('.zx-cta,.download-section');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){vis+=e.isIntersecting?1:-1;if(vis<0)vis=0});upd()});boxes.forEach(function(b){io.observe(b)});
+function upd(){bar.classList.toggle('on',scrollY>520&&!vis)}addEventListener('scroll',upd,{passive:true})})();</script>
 </body></html>

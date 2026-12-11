@@ -41,6 +41,11 @@
     @media (max-width:640px) { .wrap { padding:0 16px; } .nav { padding:16px; } }
     h1 { font-size:clamp(28px,5vw,44px); font-weight:800; letter-spacing:-.03em; margin:48px 0 14px; line-height:1.15; }
     .intro { font-size:16px; line-height:1.7; color:var(--text-dim); max-width:760px; }
+    .zq { position:sticky; top:0; z-index:5; padding:10px 0; background:var(--bg,#03212e); }
+    .zq input { width:100%; box-sizing:border-box; font:inherit; font-size:16px; color:#fff; background:rgba(234,243,248,.06); border:1px solid var(--line); border-radius:14px; padding:13px 16px; outline:none; }
+    .zq input:focus { border-color:var(--green); }
+    .zq-none { color:var(--text-dim,#9db4c0); margin:18px 0; }
+    .card[hidden], main h2[hidden], .grid[hidden], .cats[hidden] { display:none !important; }
     .cats { display:flex; flex-wrap:wrap; gap:8px; margin:28px 0 8px; }
     .cats a { font-size:13px; font-weight:600; color:var(--text); border:1px solid var(--line); background:rgba(234,243,248,.04); padding:8px 14px; border-radius:999px; }
     .cats a:hover { border-color:var(--green); color:var(--green); }
@@ -61,13 +66,15 @@
 </head>
 <body>
 <nav class="nav">
-  <a href="/urdu/" class="nav-logo">Zehn</a>
-  <a href="/urdu/" class="nav-cta">Zehn ایپ حاصل کریں</a>
+  <a href="/urdu/" class="nav-logo" style="display:flex;align-items:center;gap:9px;color:#fff"><svg viewBox="0 0 400 400" width="30" height="30" aria-hidden="true"><rect width="400" height="400" rx="108" fill="#82FF7F"/><g transform="translate(60,60) scale(11.6)" fill="#03212E"><rect x="3" y="4" width="18" height="3.4" rx="1.7"/><rect x="3" y="10.3" width="18" height="3.4" rx="1.7" transform="rotate(-32 12 12)"/><rect x="3" y="16.6" width="18" height="3.4" rx="1.7"/></g></svg><span>Zehn</span></a>
+  <a href="/urdu/#get" class="nav-cta" data-get="catalog_header">Zehn ایپ حاصل کریں</a>
 </nav>
 <main class="wrap">
   <h1>اردو میں کتابوں کے خلاصے</h1>
   <p class="intro">اردو میں کتابوں کے خلاصے: تقریباً 15–20 منٹ میں سنیں یا پڑھیں۔ ہر خلاصے کے ساتھ ہم وقت متن اور AI چیٹ ہے جو اسی کتاب کو جانتی ہے۔</p>
   <div class="cats"><a href="#personal-development">ذاتی ترقی · 73</a><a href="#career-business">کیریئر اور کاروبار · 39</a><a href="#biography-memoir">سوانح اور یادداشتیں · 36</a><a href="#psychology">نفسیات · 35</a><a href="#productivity">پیداواری صلاحیت · 29</a><a href="#leadership">قیادت · 27</a><a href="#marketing-sales">مارکیٹنگ اور سیلز · 26</a><a href="#money-investments">پیسہ اور سرمایہ کاری · 23</a><a href="#entrepreneurship">کاروباری مہارت · 19</a><a href="#health-nutrition">صحت اور غذائیت · 18</a><a href="#society-culture">معاشرہ اور ثقافت · 16</a><a href="#family">خاندان · 13</a><a href="#science">سائنس · 10</a><a href="#relationships">تعلقات · 9</a><a href="#negotiation">مذاکرات · 8</a><a href="#technology">ٹیکنالوجی · 3</a><a href="#spirituality">روحانیت · 2</a></div>
+  <div class="zq"><input type="search" id="zq" placeholder="عنوان یا مصنف سے تلاش کریں" aria-label="عنوان یا مصنف سے تلاش کریں" autocomplete="off" /></div>
+  <p class="zq-none" hidden>کوئی کتاب نہیں ملی۔ کوئی اور لفظ آزمائیں۔</p>
 <h2 id="personal-development">ذاتی ترقی<small>73</small></h2>
 <div class="grid">
 <a class="card" href="/urdu/books/book-3501/"><img src="/books/covers/thumbs/cover_xhSj6Me.webp" alt="30 دن: اپنی عادتیں بدلیں، اپنی زندگی بدلیں — کتاب کا سرورق" loading="eager" width="240" height="320" /><b>30 دن: اپنی عادتیں بدلیں، اپنی زندگی بدلیں</b><span>Marc Reklau · 29 منٹ</span></a>
@@ -511,5 +518,17 @@
   <div>© 2026 Safari Group. All rights reserved.</div>
   <div><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a><a href="/en/support/">Support</a></div>
 </footer>
+<script>(function(){var q=document.getElementById('zq');if(!q)return;var cards=[].slice.call(document.querySelectorAll('.card')),
+hs=[].slice.call(document.querySelectorAll('main h2')),none=document.querySelector('.zq-none'),cats=document.querySelector('.cats');
+cards.forEach(function(c){c._t=c.textContent.toLowerCase()});
+q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=!v||c._t.indexOf(v)>-1;c.hidden=!ok;if(ok)n++});
+hs.forEach(function(h){var g=h.nextElementSibling;if(!g||!g.classList.contains('grid'))return;var any=[].some.call(g.children,function(c){return !c.hidden});h.hidden=g.hidden=!any});
+none.hidden=n>0;cats.hidden=!!v})})();</script>
+<script id="zx-js">(function(){var u=navigator.userAgent,s=(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))?'IOS':/Android/.test(u)?'PLAY':'';
+document.querySelectorAll('[data-get]').forEach(function(a){if(s){a.href=s==='IOS'?'https://apps.apple.com/app/id6759160035':'https://play.google.com/store/apps/details?id=com.audiobook.zehn';a.target='_blank';a.rel='noopener'}
+a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','download_click',{platform:s||'web',location:a.dataset.get,lang:document.documentElement.lang})})});
+var bar=document.querySelector('.zx-bar');if(!bar||!('IntersectionObserver' in window))return;var vis=0,boxes=document.querySelectorAll('.zx-cta,.download-section');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){vis+=e.isIntersecting?1:-1;if(vis<0)vis=0});upd()});boxes.forEach(function(b){io.observe(b)});
+function upd(){bar.classList.toggle('on',scrollY>520&&!vis)}addEventListener('scroll',upd,{passive:true})})();</script>
 </body>
 </html>
